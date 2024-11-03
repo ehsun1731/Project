@@ -1360,6 +1360,9 @@
         }
       },
       "LoanManagementSystem.Services/1.0.0": {
+        "dependencies": {
+          "LoanManagementSystem.Entities": "1.0.0"
+        },
         "runtime": {
           "LoanManagementSystem.Services.dll": {
             "assemblyVersion": "1.0.0",

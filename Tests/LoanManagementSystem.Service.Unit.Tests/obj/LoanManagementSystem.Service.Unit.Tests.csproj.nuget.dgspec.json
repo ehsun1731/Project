@@ -167,7 +167,11 @@
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
+                "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
+              }
+            }
           }
         },
         "warningProperties": {

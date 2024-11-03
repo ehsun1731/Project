@@ -21,7 +21,7 @@ namespace LoanManagementSystem.Migrations
         }
         public override void Down()
         {
-          
+            Delete.Table("CustomerFinancials");
         }
 
     }

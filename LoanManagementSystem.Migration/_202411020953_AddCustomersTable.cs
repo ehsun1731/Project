@@ -20,7 +20,7 @@ namespace LoanManagementSystem.Migrations
           .WithColumn("Email").AsString(200).Nullable()
           .WithColumn("NationalCode").AsString(10).Nullable()
           .WithColumn("PhoneNumber").AsString(10).Nullable().
-          WithColumn("IsActive").AsBoolean().Nullable().WithDefaultValue(false);
+          WithColumn("IsActive").AsBoolean().WithDefaultValue(false);
 
 
 

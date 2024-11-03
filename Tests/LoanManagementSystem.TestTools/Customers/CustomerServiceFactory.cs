@@ -19,6 +19,7 @@ namespace LoanManagementSystem.TestTools.Customers
             var unitOfWork = new EfUnitOfWork(context);
             return new CustomerAppService(unitOfWork,customerRepository);
         }
+
        
     }
 }
