@@ -1,0 +1,14 @@
+﻿using LoanManagementSystem.Services.Customers.Contracts;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace LoanManagementSystem.Persistence.Ef.Customers
+{
+    public class EFCustomerRepository(
+        EfDataContext context):CustomerRepository
+    {
+    }
+}

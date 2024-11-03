@@ -2,7 +2,7 @@
 using Microsoft.Data.SqlClient;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace LoanManagementSystem.Migration;
+namespace LoanManagementSystem.Migrations;
 
 internal class Program
 {

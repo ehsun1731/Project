@@ -1,0 +1,12 @@
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Services.deps.json
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Services.pdb
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.AssemblyInfoInputs.cache
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.AssemblyInfo.cs
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.csproj.CoreCompileInputs.cache
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.sourcelink.json
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\refint\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.pdb
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\ref\LoanManagementSystem.Services.dll

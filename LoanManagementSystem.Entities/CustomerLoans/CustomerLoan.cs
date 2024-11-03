@@ -1,0 +1,23 @@
+﻿using LoanManagementSystem.Entities.Installments;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection.Metadata.Ecma335;
+using System.Text;
+using System.Threading.Tasks;
+using static LoanManagementSystem.Entities.CustomerLoans.Contracts.CustomerLoanStatus;
+
+namespace LoanManagementSystem.Entities.CustomerLoans
+{
+    public class CustomerLoan
+    {
+        public int Id { get; set; }
+        public LoanStatus Status { get; set; }
+        public DateTime? StartDate { get; set; }
+        public int CustomerId { get; set; }
+        public int LoanOfferId { get; set; }
+        public List<Installment> Installments { get; set; } = [];
+
+
+    }
+}

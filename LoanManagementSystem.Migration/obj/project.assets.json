@@ -2994,9 +2994,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migration.csproj",
-      "projectName": "LoanManagementSystem.Migration",
-      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migration.csproj",
+      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
+      "projectName": "LoanManagementSystem.Migrations",
+      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
       "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\obj\\",
       "projectStyle": "PackageReference",

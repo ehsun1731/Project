@@ -29,7 +29,7 @@ public class ConfigurationFixture
 
 public class PersistenceConfig
 {
-    public string ConnectionString { get; set; }
+    public string? ConnectionString { get; set; }
 }
 
 [CollectionDefinition(

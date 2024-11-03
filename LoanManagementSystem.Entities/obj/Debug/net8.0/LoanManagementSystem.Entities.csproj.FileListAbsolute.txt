@@ -1,0 +1,12 @@
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\bin\Debug\net8.0\LoanManagementSystem.Entities.deps.json
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\bin\Debug\net8.0\LoanManagementSystem.Entities.dll
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\bin\Debug\net8.0\LoanManagementSystem.Entities.pdb
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.AssemblyInfoInputs.cache
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.AssemblyInfo.cs
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.csproj.CoreCompileInputs.cache
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.sourcelink.json
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.dll
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\refint\LoanManagementSystem.Entities.dll
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\LoanManagementSystem.Entities.pdb
+C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Entities\obj\Debug\net8.0\ref\LoanManagementSystem.Entities.dll

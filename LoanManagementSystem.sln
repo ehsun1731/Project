@@ -1,32 +1,35 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Entities", "LoanManagementSystem.Entities\LoanManagementSystem.Entities.csproj", "{606717A6-8BC5-4FDF-ABD1-2F75091757E8}"
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Entities", "LoanManagementSystem.Entities\LoanManagementSystem.Entities.csproj", "{606717A6-8BC5-4FDF-ABD1-2F75091757E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Application", "LoanManagementSystem.Application\LoanManagementSystem.Application.csproj", "{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Application", "LoanManagementSystem.Application\LoanManagementSystem.Application.csproj", "{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Services", "LoanManagementSystem.Services\LoanManagementSystem.Services.csproj", "{B9B577C4-BB61-4E40-B988-223B3FB905A6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Services", "LoanManagementSystem.Services\LoanManagementSystem.Services.csproj", "{B9B577C4-BB61-4E40-B988-223B3FB905A6}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{303B79F1-D0CF-4499-A9CB-487DB14E33ED}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{41ED04FE-7AA9-4DD4-A3B1-0465807E63E2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Infrastructure", "LoanManagementSystem.Infrastructure\LoanManagementSystem.Infrastructure.csproj", "{69C71AA6-F672-4201-87FA-F75C1B877A61}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Infrastructure", "LoanManagementSystem.Infrastructure\LoanManagementSystem.Infrastructure.csproj", "{69C71AA6-F672-4201-87FA-F75C1B877A61}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Persistence.Ef", "LoanManagementSystem.Persistence.Ef\LoanManagementSystem.Persistence.Ef.csproj", "{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Persistence.Ef", "LoanManagementSystem.Persistence.Ef\LoanManagementSystem.Persistence.Ef.csproj", "{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Migration", "LoanManagementSystem.Migration\LoanManagementSystem.Migration.csproj", "{894ECECB-36E9-492A-ABFF-704C1C42BDF7}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Migrations", "LoanManagementSystem.Migration\LoanManagementSystem.Migrations.csproj", "{894ECECB-36E9-492A-ABFF-704C1C42BDF7}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{33FF5F2A-008C-4DF4-96CE-20BD061510E0}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.RestApi", "LoanManagementSystem.RestApi\LoanManagementSystem.RestApi.csproj", "{9DD69292-F476-485A-AE9F-3C9DCD885632}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.RestApi", "LoanManagementSystem.RestApi\LoanManagementSystem.RestApi.csproj", "{9DD69292-F476-485A-AE9F-3C9DCD885632}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{CF5CE443-6F20-4735-BCFD-DC56ECE84974}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Application.Integration.Tests", "Tests\LoanManagementSystem.Application.Integration.Tests\LoanManagementSystem.Application.Integration.Tests.csproj", "{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Application.Integration.Tests", "Tests\LoanManagementSystem.Application.Integration.Tests\LoanManagementSystem.Application.Integration.Tests.csproj", "{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.Service.Unit.Tests", "Tests\LoanManagementSystem.Service.Unit.Tests\LoanManagementSystem.Service.Unit.Tests.csproj", "{2D775135-9343-49D2-A67C-238701CE4E41}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.Service.Unit.Tests", "Tests\LoanManagementSystem.Service.Unit.Tests\LoanManagementSystem.Service.Unit.Tests.csproj", "{2D775135-9343-49D2-A67C-238701CE4E41}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoanManagementSystem.TestTools", "Tests\LoanManagementSystem.TestTools\LoanManagementSystem.TestTools.csproj", "{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanManagementSystem.TestTools", "Tests\LoanManagementSystem.TestTools\LoanManagementSystem.TestTools.csproj", "{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -75,9 +78,12 @@ Global
 		{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20} = {303B79F1-D0CF-4499-A9CB-487DB14E33ED}
 		{606717A6-8BC5-4FDF-ABD1-2F75091757E8} = {303B79F1-D0CF-4499-A9CB-487DB14E33ED}
+		{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20} = {303B79F1-D0CF-4499-A9CB-487DB14E33ED}
 		{B9B577C4-BB61-4E40-B988-223B3FB905A6} = {303B79F1-D0CF-4499-A9CB-487DB14E33ED}
 		{69C71AA6-F672-4201-87FA-F75C1B877A61} = {41ED04FE-7AA9-4DD4-A3B1-0465807E63E2}
 		{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18} = {41ED04FE-7AA9-4DD4-A3B1-0465807E63E2}
@@ -86,5 +92,8 @@ Global
 		{2379CCFE-49FC-44AE-BBAA-288BFF8227F4} = {CF5CE443-6F20-4735-BCFD-DC56ECE84974}
 		{2D775135-9343-49D2-A67C-238701CE4E41} = {CF5CE443-6F20-4735-BCFD-DC56ECE84974}
 		{080CEB01-1DDA-4839-8874-DF4C0B70B3EB} = {CF5CE443-6F20-4735-BCFD-DC56ECE84974}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2BCD8F8F-03EA-4E76-A61B-B968F03BF185}
 	EndGlobalSection
 EndGlobal

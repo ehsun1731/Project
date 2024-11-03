@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Oo9YsW+L5/U=",
+  "dgSpecHash": "Q7mCwxkAzls=",
   "success": true,
-  "projectFilePath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migration.csproj",
+  "projectFilePath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\AVA\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\AVA\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
