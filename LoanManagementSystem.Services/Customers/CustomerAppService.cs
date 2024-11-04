@@ -1,5 +1,4 @@
 ﻿using LoanManagementSystem.Entities.Customers;
-using LoanManagementSystem.Service.Unit.Tests.Customers;
 using LoanManagementSystem.Services.Customers.Contracts;
 using LoanManagementSystem.Services.Customers.Contracts.DTOs;
 using LoanManagementSystem.Services.Customers.Exeptions;

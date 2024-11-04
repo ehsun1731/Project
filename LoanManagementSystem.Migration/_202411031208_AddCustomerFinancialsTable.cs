@@ -14,7 +14,7 @@ namespace LoanManagementSystem.Migrations
         {
             Create.Table("CustomerFinancials")
           .WithColumn("Id").AsInt32().Identity().PrimaryKey()
-          .WithColumn("JobType").AsString().NotNullable()
+          .WithColumn("JobType").AsInt32().NotNullable()
           .WithColumn("Income").AsDouble().NotNullable()
           .WithColumn("Property").AsDouble().NotNullable()
           .WithColumn("CustomerId").AsInt32().NotNullable();

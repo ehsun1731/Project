@@ -1,8 +1,8 @@
-﻿namespace LoanManagementSystem.Service.Unit.Tests.Customers
+﻿namespace LoanManagementSystem.Services.Customers.Contracts.DTOs
 {
     public class UpdateCustomerDto
     {
-      
+
 
         public string Name { get; set; }
         public string LastName { get; set; }

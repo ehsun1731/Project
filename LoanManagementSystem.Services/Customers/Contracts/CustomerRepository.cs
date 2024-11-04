@@ -11,6 +11,7 @@ namespace LoanManagementSystem.Services.Customers.Contracts
     {
         void Add(Customer customer);
         Customer FindById(int customerId);
+        bool IsExist(int customerId);
         void Update(Customer customer);
     }
 }

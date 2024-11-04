@@ -1,5 +1,10 @@
-﻿using LoanManagementSystem.Services.CustomerLoans.Contracts;
+﻿using LoanManagementSystem.Entities.CustomersFinancialIs;
+
+using LoanManagementSystem.Services.CustomerLoans.Contracts;
+using LoanManagementSystem.Services.Customers.Contracts;
 using LoanManagementSystem.Services.CustomersFinancialIs.Contracts;
+using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs;
+using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.Exeptions;
 using LoanManagementSystem.Services.UnitOfWorks;
 using System;
 using System.Collections.Generic;
@@ -9,9 +14,40 @@ using System.Threading.Tasks;
 
 namespace LoanManagementSystem.Services.CustomersFinancialIs
 {
-  public  class CustomerFinanciallAppService(
-      UnitOfWork unitOfWork,
-      CustomerLoanRepository customerLoanRepository):CustomerFinanciallService
+    public class CustomerFinanciallAppService(
+        UnitOfWork unitOfWork,
+        CustomerFinanciallRepository customerFinanciallRepository,
+        CustomerRepository customerRepository) : CustomerFinanciallService
     {
+        public int Add(int customerId, AddCustomerFinanciallDto dto)
+        {
+            if (!customerRepository.IsExist(customerId))
+                throw new CustomerDoesntExist();
+            if (customerFinanciallRepository.IsCustomerFinanciallExist(customerId))
+                throw new CustomerAlreadyHaveAFinancialInformation();
+            var customerFinanciall = new CustomerFinancial()
+            {
+                CustomerId=customerId,
+                Income=dto.Income,
+                JobType=dto.JobType,
+                Property=dto.Property
+
+            };
+            customerFinanciallRepository.Add(customerFinanciall);
+            unitOfWork.Save();
+            return customerFinanciall.Id;
+        }
+
+        public void Update(int customerId, UpdateCustomerFinanciallDto dto)
+        {
+            var customerFinanciall = customerFinanciallRepository.FindByCustomerId(customerId)
+                ?? throw new CustomerFinancialDoesntExist();
+            customerFinanciall.Income = dto.Income;
+            customerFinanciall.JobType = dto.JobType;
+            customerFinanciall.Property = dto.Property;
+            customerFinanciallRepository.Update(customerFinanciall);
+            unitOfWork.Save();
+
+        }
     }
 }

@@ -21,6 +21,11 @@ namespace LoanManagementSystem.Persistence.Ef.Customers
            return context.Set<Customer>().FirstOrDefault(_ => _.Id == customerId);
         }
 
+        public bool IsExist(int customerId)
+        {
+           return context.Set<Customer>().Any(_ => _.Id == customerId);
+        }
+
         public void Update(Customer customer)
         {
             context.Set<Customer>().Update(customer);

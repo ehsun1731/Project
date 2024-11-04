@@ -1,4 +1,4 @@
-﻿using LoanManagementSystem.Service.Unit.Tests.Customers;
+﻿using LoanManagementSystem.Services.Customers.Contracts.DTOs;
 using System;
 using System.Collections.Generic;
 using System.Linq;

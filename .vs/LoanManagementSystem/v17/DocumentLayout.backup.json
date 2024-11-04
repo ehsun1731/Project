@@ -3,36 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.service.unit.tests\\customers\\customerservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.service.unit.tests\\customers\\customerservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.service.unit.tests\\customerfinancialis\\customerfinanciallsservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.service.unit.tests\\customerfinancialis\\customerfinanciallsservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customers\\customerappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customers\\customerappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.testtools\\customerfinancialis\\customerfinanciallbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|solutionrelative:tests\\loanmanagementsystem.testtools\\customerfinancialis\\customerfinanciallbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customers\\exeptions\\incompletecustomerinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customers\\exeptions\\incompletecustomerinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customersfinancialis\\customerfinanciallappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customersfinancialis\\customerfinanciallappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.testtools\\customers\\updatecustomerdtobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|solutionrelative:tests\\loanmanagementsystem.testtools\\customers\\updatecustomerdtobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}|LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.persistence.ef\\customerfinancials\\efcustomerfinancialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}|LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj|solutionrelative:loanmanagementsystem.persistence.ef\\customerfinancials\\efcustomerfinancialrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customersfinancialis\\contracts\\customerfinanciallrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customersfinancialis\\contracts\\customerfinanciallrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customersfinancialis\\contracts\\exeptions\\customerfinancialdoesntexist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customersfinancialis\\contracts\\exeptions\\customerfinancialdoesntexist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customersfinancialis\\contracts\\dtos\\updatecustomerfinancialldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customersfinancialis\\contracts\\dtos\\updatecustomerfinancialldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.testtools\\customerfinancialis\\addcustomerfinancialldtobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|solutionrelative:tests\\loanmanagementsystem.testtools\\customerfinancialis\\addcustomerfinancialldtobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customersfinancialis\\contracts\\exeptions\\customerdoesntexist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customersfinancialis\\contracts\\exeptions\\customerdoesntexist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.testtools\\customerfinancialis\\customerfinanciallservicefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|solutionrelative:tests\\loanmanagementsystem.testtools\\customerfinancialis\\customerfinanciallservicefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.testtools\\customers\\customerbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{080CEB01-1DDA-4839-8874-DF4C0B70B3EB}|Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj|solutionrelative:tests\\loanmanagementsystem.testtools\\customers\\customerbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customers\\exeptions\\customerisnotregistered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customers\\exeptions\\customerisnotregistered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customers\\contracts\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customers\\contracts\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\customers\\contracts\\dtos\\updatecustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customers\\contracts\\dtos\\updatecustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,111 +54,147 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IncompleteCustomerInformation.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Exeptions\\IncompleteCustomerInformation.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\Customers\\Exeptions\\IncompleteCustomerInformation.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Exeptions\\IncompleteCustomerInformation.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\Customers\\Exeptions\\IncompleteCustomerInformation.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "CustomerFinancialDoesntExist.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerFinancialDoesntExist.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerFinancialDoesntExist.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerFinancialDoesntExist.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerFinancialDoesntExist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T18:18:52.99Z",
+              "WhenOpened": "2024-11-04T14:00:57.848Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "UpdateCustomerDtoBuilder.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\Customers\\UpdateCustomerDtoBuilder.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.TestTools\\Customers\\UpdateCustomerDtoBuilder.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\Customers\\UpdateCustomerDtoBuilder.cs",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.TestTools\\Customers\\UpdateCustomerDtoBuilder.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Title": "EFCustomerFinancialRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\CustomerFinancials\\EFCustomerFinancialRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Persistence.Ef\\CustomerFinancials\\EFCustomerFinancialRepository.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\CustomerFinancials\\EFCustomerFinancialRepository.cs",
+              "RelativeToolTip": "LoanManagementSystem.Persistence.Ef\\CustomerFinancials\\EFCustomerFinancialRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswB4AAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T18:07:12.877Z",
+              "WhenOpened": "2024-11-04T13:58:24.675Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CustomerBuilder.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAAAOAAAAAAAAAA==",
+              "Title": "CustomerFinanciallRepository.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\CustomerFinanciallRepository.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\CustomerFinanciallRepository.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\CustomerFinanciallRepository.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\CustomerFinanciallRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswAkAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T17:51:33.385Z",
+              "WhenOpened": "2024-11-04T13:57:58.408Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CustomerIsNotRegistered.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Exeptions\\CustomerIsNotRegistered.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\Customers\\Exeptions\\CustomerIsNotRegistered.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Exeptions\\CustomerIsNotRegistered.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\Customers\\Exeptions\\CustomerIsNotRegistered.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CustomerFinanciallAppService.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\CustomerFinanciallAppService.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomersFinancialIs\\CustomerFinanciallAppService.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\CustomerFinanciallAppService.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\CustomersFinancialIs\\CustomerFinanciallAppService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowC8AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T17:47:16.994Z",
+              "WhenOpened": "2024-11-04T13:55:48.979Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CustomerService.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Contracts\\CustomerService.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\Customers\\Contracts\\CustomerService.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Contracts\\CustomerService.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\Customers\\Contracts\\CustomerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Title": "UpdateCustomerFinanciallDto.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\DTOs\\UpdateCustomerFinanciallDto.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\DTOs\\UpdateCustomerFinanciallDto.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\DTOs\\UpdateCustomerFinanciallDto.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\DTOs\\UpdateCustomerFinanciallDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T17:42:42.235Z",
+              "WhenOpened": "2024-11-04T13:54:20.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDoesntExist.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerDoesntExist.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerDoesntExist.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerDoesntExist.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\CustomersFinancialIs\\Contracts\\Exeptions\\CustomerDoesntExist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T09:47:36.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.TestTools\\Customers\\CustomerBuilder.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T08:54:15.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddCustomerFinanciallDtobuilder.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\AddCustomerFinanciallDtobuilder.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\AddCustomerFinanciallDtobuilder.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\AddCustomerFinanciallDtobuilder.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\AddCustomerFinanciallDtobuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T08:46:56.469Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CustomerAppService.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\CustomerAppService.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\Customers\\CustomerAppService.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\CustomerAppService.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\Customers\\CustomerAppService.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAgwD8AAAAiAAAAAAAAAA==",
+              "Title": "CustomerFinanciallBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallBuilder.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallBuilder.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallBuilder.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallBuilder.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwA8AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T17:39:51.193Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "UpdateCustomerDto.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Contracts\\DTOs\\UpdateCustomerDto.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\Customers\\Contracts\\DTOs\\UpdateCustomerDto.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\Customers\\Contracts\\DTOs\\UpdateCustomerDto.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\Customers\\Contracts\\DTOs\\UpdateCustomerDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T17:38:05.181Z",
+              "WhenOpened": "2024-11-04T08:36:14.834Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CustomerServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\Customers\\CustomerServiceTests.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Service.Unit.Tests\\Customers\\CustomerServiceTests.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\Customers\\CustomerServiceTests.cs",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.Service.Unit.Tests\\Customers\\CustomerServiceTests.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAQwE4AAAAbAAAAAAAAAA==",
+              "Title": "CustomerFinanciallsServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerFinancialIs\\CustomerFinanciallsServiceTest.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerFinancialIs\\CustomerFinanciallsServiceTest.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerFinancialIs\\CustomerFinanciallsServiceTest.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerFinancialIs\\CustomerFinanciallsServiceTest.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAqwG0AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-03T17:34:53.658Z",
+              "WhenOpened": "2024-11-04T08:28:30.75Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerFinanciallServiceFactory.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallServiceFactory.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallServiceFactory.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallServiceFactory.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.TestTools\\CustomerFinancialIs\\CustomerFinanciallServiceFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-04T08:27:04.14Z"
             }
           ]
         }

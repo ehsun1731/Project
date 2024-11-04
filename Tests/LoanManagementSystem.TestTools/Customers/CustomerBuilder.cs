@@ -21,7 +21,7 @@ namespace LoanManagementSystem.TestTools.Customers
                 Email = "e@gmail.com",
                 NationalCode = "33",
                 PhoneNumber = "55",
-                IsActive=false
+                IsActive=true
 
             };
             

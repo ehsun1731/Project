@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LoanManagementSystem.Entities.CustomersFinancialIs;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,5 +9,9 @@ namespace LoanManagementSystem.Services.CustomersFinancialIs.Contracts
 {
     public interface CustomerFinanciallRepository
     {
+        void Add(CustomerFinancial customerFinanciall);
+        CustomerFinancial FindByCustomerId(int customerId);
+        bool IsCustomerFinanciallExist(int customerId);
+        void Update(CustomerFinancial customerFinanciall);
     }
 }

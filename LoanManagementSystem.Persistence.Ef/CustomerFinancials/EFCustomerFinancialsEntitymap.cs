@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace LoanManagementSystem.Persistence.Ef.CustomersFinancials
+namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
 {
     public class EFCustomerFinancialsEntitymap : IEntityTypeConfiguration<CustomerFinancial>
     {
