@@ -14,8 +14,8 @@ namespace LoanManagementSystem.Migrations
         {
             Create.Table("LoanOffers")
            .WithColumn("Id").AsInt32().Identity().PrimaryKey()
-           .WithColumn("Title").AsString().NotNullable()
-           .WithColumn("DurationAsMounth").AsInt32().NotNullable()
+           .WithColumn("Type").AsInt32().NotNullable()
+           .WithColumn("DurationAsMounth").AsDouble().NotNullable()
            .WithColumn("TotalAmount").AsDouble().NotNullable()
            .WithColumn("MounthlyAmount").AsDouble().NotNullable()
            .WithColumn("AnnualInterestRate").AsDouble().NotNullable()

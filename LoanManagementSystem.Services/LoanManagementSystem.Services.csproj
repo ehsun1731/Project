@@ -9,7 +9,6 @@
     <ItemGroup>
       <Folder Include="CustomerLoans\Contracts\DTOs\" />
       <Folder Include="Installments\Contracts\DTOs\" />
-      <Folder Include="LoanOffers\Contracts\DTOs\" />
     </ItemGroup>
 
     <ItemGroup>

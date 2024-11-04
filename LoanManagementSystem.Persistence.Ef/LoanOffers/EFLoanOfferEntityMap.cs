@@ -22,7 +22,7 @@ namespace LoanManagementSystem.Persistence.Ef.LoanOffers
                 .Property(_ => _.Id)
                 .UseIdentityColumn();
             builder
-                .Property(_ => _.Title)
+                .Property(_ => _.Type)
                 .IsRequired();
             builder
               .Property(_ => _.DurationAsMounth)

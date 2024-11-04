@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoanManagementSystem.Migrations")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eaa8d3216a2ac87b7ae6b202e0a8780f867745ad")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f91ef5439f80f1e58cecbafceb3c8d8b65b4649d")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoanManagementSystem.Migrations")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoanManagementSystem.Migrations")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

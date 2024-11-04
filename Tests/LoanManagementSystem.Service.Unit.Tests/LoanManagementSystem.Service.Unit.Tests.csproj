@@ -25,7 +25,6 @@
 
     <ItemGroup>
       <Folder Include="CustomerLoans\" />
-      <Folder Include="LoanOffers\" />
     </ItemGroup>
 
 </Project>
