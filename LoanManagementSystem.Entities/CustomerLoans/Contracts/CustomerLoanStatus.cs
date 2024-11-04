@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace LoanManagementSystem.Entities.CustomerLoans.Contracts
 {
-    public class CustomerLoanStatus
+    public class CustomerLoanStatuses
     {
-        public enum LoanStatus
+        public enum CustomerLoanStatus
         {
 
             Pending = 1,

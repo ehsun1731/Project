@@ -9,7 +9,11 @@ using System.Threading.Tasks;
 namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
 {
     public class EFCustomerLoanRepository(
-        EfDataContext context):CustomerLoanRepository
+        EfDataContext context) : CustomerLoanRepository
     {
+        public void Add(CustomerLoan customerLoan)
+        {
+            context.Set<CustomerLoan>().Add(customerLoan);
+        }
     }
 }

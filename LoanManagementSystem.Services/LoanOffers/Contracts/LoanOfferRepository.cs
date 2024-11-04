@@ -10,5 +10,6 @@ namespace LoanManagementSystem.Services.LoanOffers.Contracts
     public interface LoanOfferRepository
     {
         void Add(LoanOffer loanOffer);
+        bool IsExist(int loanOfferId);
     }
 }

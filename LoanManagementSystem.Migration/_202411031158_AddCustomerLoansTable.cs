@@ -15,7 +15,7 @@ namespace LoanManagementSystem.Migrations
             Create.Table("CustomerLoans")
               .WithColumn("Id").AsInt32().Identity().PrimaryKey()
               .WithColumn("StartDate").AsDateTime().Nullable()
-              .WithColumn("Status").AsInt32().NotNullable()
+              .WithColumn("Status").AsInt32().WithDefaultValue("1").NotNullable()
               .WithColumn("CustomerId").AsInt32().NotNullable()
               .WithColumn("LoanOfferId").AsInt32().NotNullable();
         }

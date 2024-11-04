@@ -1,4 +1,5 @@
 ﻿using LoanManagementSystem.Entities.CustomerLoans;
+using LoanManagementSystem.Entities.CustomerLoans.Contracts;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using System;
@@ -6,6 +7,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static LoanManagementSystem.Entities.CustomerLoans.Contracts.CustomerLoanStatuses;
 
 namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
 {
@@ -26,6 +28,7 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
              .IsRequired(false);
             builder
                 .Property(_ => _.Status)
+                .HasDefaultValue(CustomerLoanStatus.Pending)
                 .IsRequired();
             builder
               .Property(_ => _.CustomerId)

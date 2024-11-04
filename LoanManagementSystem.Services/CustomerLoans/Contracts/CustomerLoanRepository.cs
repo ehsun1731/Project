@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LoanManagementSystem.Entities.CustomerLoans;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,5 +9,6 @@ namespace LoanManagementSystem.Services.CustomerLoans.Contracts
 {
     public interface CustomerLoanRepository
     {
+        void Add(CustomerLoan customerLoan);
     }
 }

@@ -3,16 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.service.unit.tests\\loanoffers\\loanofferservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.service.unit.tests\\loanoffers\\loanofferservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\loanoffers\\contracts\\loanofferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\loanoffers\\contracts\\loanofferservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\loanmanagementsystem.services\\loanoffers\\loanofferappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\loanoffers\\loanofferappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.service.unit.tests\\customerloans\\customerloanservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.service.unit.tests\\customerloans\\customerloanservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoanOfferService.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanOffers\\Contracts\\LoanOfferService.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\LoanOffers\\Contracts\\LoanOfferService.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanOffers\\Contracts\\LoanOfferService.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\LoanOffers\\Contracts\\LoanOfferService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-04T17:07:15.382Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "LoanOfferAppService.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanOffers\\LoanOfferAppService.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\LoanOffers\\LoanOfferAppService.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanOffers\\LoanOfferAppService.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\LoanOffers\\LoanOfferAppService.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAA5wEAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-04T17:03:10.602Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "LoanOfferServiceTest.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanOffers\\LoanOfferServiceTest.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanOffers\\LoanOfferServiceTest.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanOffers\\LoanOfferServiceTest.cs*",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanOffers\\LoanOfferServiceTest.cs*",
-              "ViewState": "AgIAACYAAAAAAAAAAAAIwD8AAAAyAAAAAAAAAA==",
+              "Title": "CustomerLoanServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAhwEQAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-04T17:01:53.936Z",
+              "WhenOpened": "2024-11-04T19:04:18.374Z",
               "EditorCaption": ""
             }
           ]
