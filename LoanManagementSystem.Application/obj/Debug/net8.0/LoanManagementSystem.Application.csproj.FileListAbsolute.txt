@@ -10,3 +10,15 @@ C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Applicat
 C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Application\obj\Debug\net8.0\refint\LoanManagementSystem.Application.dll
 C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.pdb
 C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Application\obj\Debug\net8.0\ref\LoanManagementSystem.Application.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Application.deps.json
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Application.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Application.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.AssemblyInfoInputs.cache
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.AssemblyInfo.cs
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.sourcelink.json
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\refint\LoanManagementSystem.Application.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\ref\LoanManagementSystem.Application.dll

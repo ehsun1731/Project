@@ -1,4 +1,5 @@
 ﻿using LoanManagementSystem.Entities.CustomersFinancialIs;
+using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,6 +12,7 @@ namespace LoanManagementSystem.Services.CustomersFinancialIs.Contracts
     {
         void Add(CustomerFinancial customerFinanciall);
         CustomerFinancial FindByCustomerId(int customerId);
+        GetFinanciallCustomerDto GetByCustomerId(int customerId);
         bool IsCustomerFinanciallExist(int customerId);
         void Update(CustomerFinancial customerFinanciall);
     }

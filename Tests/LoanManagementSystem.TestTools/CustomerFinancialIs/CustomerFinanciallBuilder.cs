@@ -32,6 +32,23 @@ namespace LoanManagementSystem.TestTools.CustomerFinancialIs
             _customerFinanciall.CustomerId = id;
             return this;
         }
+        public CustomerFinanciallBuilder WithJobType(Job job)
+        {
+            _customerFinanciall.JobType = job;
+            return this;
+        }
+
+             public CustomerFinanciallBuilder WithIncome(double income)
+        {
+            _customerFinanciall.Income = income;
+            return this;
+        }
+             public CustomerFinanciallBuilder WithProperty(double property)
+        {
+            _customerFinanciall.Property = property;
+            return this;
+        }
+
         public CustomerFinancial Build()
         {
             return _customerFinanciall;

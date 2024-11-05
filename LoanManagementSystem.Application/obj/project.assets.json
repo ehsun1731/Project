@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj",
+      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj",
       "projectName": "LoanManagementSystem.Application",
-      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj",
+      "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj",
       "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Application\\obj\\",
+      "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",

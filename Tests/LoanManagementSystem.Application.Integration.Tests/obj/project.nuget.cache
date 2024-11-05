@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "e3FSvir9s90=",
+  "dgSpecHash": "QWch8Qk0SJc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj",
+  "projectFilePath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\AVA\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\AVA\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",

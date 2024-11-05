@@ -5780,11 +5780,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj",
       "projectName": "LoanManagementSystem.Application.Integration.Tests",
-      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj",
+      "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj",
       "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Application.Integration.Tests\\obj\\",
+      "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",

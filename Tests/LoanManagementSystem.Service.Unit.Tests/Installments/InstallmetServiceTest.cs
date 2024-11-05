@@ -17,8 +17,13 @@ namespace LoanManagementSystem.Service.Unit.Tests.Installments
         {
             _sut = InstallmentServiceFactory.CreatService(SetupContext);
         }
-        
 
+        [Fact]
+        public void Update_pay_a_instalments_properly()
+        {
+            
+           
+        }
 
     }
 }

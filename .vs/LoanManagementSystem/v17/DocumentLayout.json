@@ -1,12 +1,7 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|c:\\users\\ava\\desktop\\proj\\loanmanagementsystem_raw\\tests\\loanmanagementsystem.service.unit.tests\\customerloans\\customerloanservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2D775135-9343-49D2-A67C-238701CE4E41}|Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.service.unit.tests\\customerloans\\customerloanservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "WorkspaceRootPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\",
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -14,20 +9,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": -1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CustomerLoanServiceTest.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.Service.Unit.Tests\\CustomerLoans\\CustomerLoanServiceTest.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAhwEQAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-04T19:04:18.374Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }

@@ -12,5 +12,9 @@ namespace LoanManagementSystem.Services.Installments
         UnitOfWork unitOfWork,
         InstallmentRepository installmentRepository): InstallmentService
     {
+
+
+
+
     }
 }

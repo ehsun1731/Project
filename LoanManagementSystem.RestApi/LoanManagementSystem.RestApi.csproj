@@ -18,11 +18,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Customers\" />
-      <Folder Include="CustomersFinancials\" />
       <Folder Include="Installments\" />
-      <Folder Include="LoanOffers\" />
-      <Folder Include="CustomerLoans\" />
     </ItemGroup>
 
 </Project>

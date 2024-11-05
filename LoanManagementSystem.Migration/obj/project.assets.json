@@ -2994,11 +2994,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
+      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
       "projectName": "LoanManagementSystem.Migrations",
-      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
+      "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Migration\\LoanManagementSystem.Migrations.csproj",
       "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Migration\\obj\\",
+      "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Migration\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",

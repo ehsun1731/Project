@@ -6,7 +6,7 @@ namespace LoanManagementSystem.Migrations;
 
 internal class Program
 {
-    private static readonly string _dbName = "LoanManagementSystem_DB";
+    private static readonly string _dbName = "LoanManagementSystem_Test";
 
     private static readonly string _connectionStringWithoutDatabase =
         "server=.;Trusted_Connection=True;Encrypt=false;TrustServerCertificate=true;";

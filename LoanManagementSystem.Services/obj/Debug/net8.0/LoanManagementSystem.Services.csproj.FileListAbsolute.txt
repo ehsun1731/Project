@@ -14,3 +14,19 @@ C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services
 C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Entities.pdb
 C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.csproj.AssemblyReference.cache
 C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Services\obj\Debug\net8.0\LoanMana.1DF29F10.Up2Date
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Services.deps.json
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Services.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Entities.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\bin\Debug\net8.0\LoanManagementSystem.Entities.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.csproj.AssemblyReference.cache
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.AssemblyInfoInputs.cache
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.AssemblyInfo.cs
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.csproj.CoreCompileInputs.cache
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.sourcelink.json
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanMana.1DF29F10.Up2Date
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\refint\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\LoanManagementSystem.Services.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Services\obj\Debug\net8.0\ref\LoanManagementSystem.Services.dll

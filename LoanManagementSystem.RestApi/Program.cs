@@ -1,5 +1,20 @@
 using LoanManagementSystem.Persistence.Ef;
+using LoanManagementSystem.Persistence.Ef.CustomerFinancials;
+using LoanManagementSystem.Persistence.Ef.CustomerLoans;
+using LoanManagementSystem.Persistence.Ef.Customers;
+using LoanManagementSystem.Persistence.Ef.Installments;
+using LoanManagementSystem.Persistence.Ef.LoanOffers;
 using LoanManagementSystem.Persistence.Ef.UnitOfWorks;
+using LoanManagementSystem.Services.CustomerLoans.Contracts;
+using LoanManagementSystem.Services.CustomerLoans;
+using LoanManagementSystem.Services.Customers.Contracts;
+using LoanManagementSystem.Services.Customers;
+using LoanManagementSystem.Services.CustomersFinancialIs.Contracts;
+using LoanManagementSystem.Services.CustomersFinancialIs;
+using LoanManagementSystem.Services.Installments.Contracts;
+using LoanManagementSystem.Services.Installments;
+using LoanManagementSystem.Services.LoanOffers.Contracts;
+using LoanManagementSystem.Services.LoanOffers;
 using LoanManagementSystem.Services.UnitOfWorks;
 using Microsoft.EntityFrameworkCore;
 
@@ -14,6 +29,22 @@ builder.Services.AddDbContext<EfDataContext>(options =>
         builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddScoped<UnitOfWork, EfUnitOfWork>();
+builder.Services.AddScoped<CustomerService, CustomerAppService>();
+builder.Services.AddScoped<CustomerRepository, EFCustomerRepository>();
+
+builder.Services.AddScoped<CustomerFinanciallService, CustomerFinanciallAppService>();
+builder.Services.AddScoped<CustomerFinanciallRepository, EFCustomerFinancialRepository>();
+
+builder.Services.AddScoped<CustomerLoanService, CustomerLoanAppService>();
+builder.Services.AddScoped<CustomerLoanRepository, EFCustomerLoanRepository>();
+builder.Services.AddScoped<InstallmentQuery, EFInstallmentQueries>();
+
+
+builder.Services.AddScoped<LoanOfferService, LoanOfferAppService>();
+builder.Services.AddScoped<LoanOfferRepository, EFLoanOfferRepository>();
+
+builder.Services.AddScoped<InstallmentService, InstallmentAppService>();
+builder.Services.AddScoped<InstallmentRepository, EFInstallmentRepository>();
 
 var app = builder.Build();
 

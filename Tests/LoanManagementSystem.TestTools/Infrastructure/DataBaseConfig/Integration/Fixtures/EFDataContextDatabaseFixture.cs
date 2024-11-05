@@ -14,6 +14,6 @@ public class EFDataContextDatabaseFixture : DatabaseFixture
         
 
         return new EfDataContext(
-            $"server=.;database=LoanManagementSystem_DB;Trusted_Connection=True;Encrypt=false;TrustServerCertificate=true;");
+            $"server=.;database=LoanManagementSystem_Test;Trusted_Connection=True;Encrypt=false;TrustServerCertificate=true;");
     }
 }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj": {}
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj",
+        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj",
         "projectName": "LoanManagementSystem.Entities",
-        "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj",
+        "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj",
         "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\obj\\",
+        "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -65,14 +65,14 @@
         }
       }
     },
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj": {
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj",
+        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj",
         "projectName": "LoanManagementSystem.Persistence.Ef",
-        "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj",
+        "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj",
         "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\obj\\",
+        "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -90,11 +90,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
-                "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
+              "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
+                "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
               },
-              "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj": {
-                "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj"
+              "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj": {
+                "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj"
               }
             }
           }
@@ -143,14 +143,14 @@
         }
       }
     },
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj": {
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
+        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
         "projectName": "LoanManagementSystem.Services",
-        "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
+        "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
         "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\obj\\",
+        "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -168,8 +168,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
-                "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
+              "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
+                "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
               }
             }
           }
@@ -208,14 +208,14 @@
         }
       }
     },
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj": {
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj",
         "projectName": "LoanManagementSystem.Service.Unit.Tests",
-        "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj",
+        "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj",
         "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\obj\\",
+        "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Service.Unit.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -233,8 +233,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj": {
-                "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj"
+              "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj": {
+                "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj"
               }
             }
           }
@@ -314,14 +314,14 @@
         }
       }
     },
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj": {
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj",
+        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj",
         "projectName": "LoanManagementSystem.TestTools",
-        "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj",
+        "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.TestTools\\LoanManagementSystem.TestTools.csproj",
         "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.TestTools\\obj\\",
+        "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.TestTools\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -339,8 +339,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj": {
-                "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj"
+              "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj": {
+                "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj"
               }
             }
           }

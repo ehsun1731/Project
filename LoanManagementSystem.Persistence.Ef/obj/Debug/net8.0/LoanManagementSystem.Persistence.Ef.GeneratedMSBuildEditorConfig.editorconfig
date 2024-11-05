@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = LoanManagementSystem.Persistence.Ef
-build_property.ProjectDir = C:\Users\AVA\Desktop\proj\LoanManagementSystem_Raw\LoanManagementSystem.Persistence.Ef\
+build_property.ProjectDir = C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Persistence.Ef\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

@@ -32,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
+      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
       "projectName": "LoanManagementSystem.Services",
-      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
+      "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj",
       "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Services\\obj\\",
+      "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -54,8 +54,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
-              "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
+            "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj": {
+              "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Entities\\LoanManagementSystem.Entities.csproj"
             }
           }
         }

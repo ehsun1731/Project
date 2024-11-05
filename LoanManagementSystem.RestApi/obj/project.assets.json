@@ -3280,11 +3280,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.RestApi\\LoanManagementSystem.RestApi.csproj",
+      "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.RestApi\\LoanManagementSystem.RestApi.csproj",
       "projectName": "LoanManagementSystem.RestApi",
-      "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.RestApi\\LoanManagementSystem.RestApi.csproj",
+      "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.RestApi\\LoanManagementSystem.RestApi.csproj",
       "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.RestApi\\obj\\",
+      "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.RestApi\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -3302,8 +3302,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj": {
-              "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj"
+            "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj": {
+              "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj"
             }
           }
         }

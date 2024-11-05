@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cmTIcJnBi/8=",
+  "dgSpecHash": "eguXIsBspWI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj",
+  "projectFilePath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Service.Unit.Tests\\LoanManagementSystem.Service.Unit.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\AVA\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\AVA\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",

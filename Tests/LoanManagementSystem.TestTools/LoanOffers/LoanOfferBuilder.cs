@@ -21,11 +21,17 @@ namespace LoanManagementSystem.TestTools.LoanOffers
                 DurationAsMounth=1,
                 MounthlyAmount=1,
                 MountlyPenalty=1,
-                TotalAmount=1,
+                TotalAmount=100000000,
                 Type=LoanType.ShortTerm
 
             };
         }
+        public LoanOfferBuilder WithTotalAmount(double totalAmount)
+        {
+            _loanOffer.TotalAmount = totalAmount;
+            return this;
+        }
+       
         public LoanOffer Build()
         {
             return _loanOffer;

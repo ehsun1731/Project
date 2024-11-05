@@ -1,5 +1,6 @@
 ﻿using LoanManagementSystem.Entities.CustomersFinancialIs;
 using LoanManagementSystem.Services.CustomersFinancialIs.Contracts;
+using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,9 +17,22 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
             context.Set<CustomerFinancial>().Add(customerFinanciall);
         }
 
-        public CustomerFinancial FindByCustomerId(int customerId)
+        public CustomerFinancial? FindByCustomerId(int customerId)
         {
             return context.Set<CustomerFinancial>().SingleOrDefault(_ => _.CustomerId == customerId);
+        }
+
+        public GetFinanciallCustomerDto GetByCustomerId(int customerId)
+        {
+          return context.Set<CustomerFinancial>()
+                .Where(_ => _.CustomerId == customerId)
+                .Select(_ => new GetFinanciallCustomerDto()
+            {
+                    Income=_.Income,
+                    Property=_.Property,
+                    JobType=_.JobType
+            }).FirstOrDefault();
+           
         }
 
         public bool IsCustomerFinanciallExist(int customerId)

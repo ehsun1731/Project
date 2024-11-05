@@ -127,6 +127,8 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
             expected.Should().BeEquivalentTo(customerFinanciall);
         }
 
+   
+
 
     }
 }

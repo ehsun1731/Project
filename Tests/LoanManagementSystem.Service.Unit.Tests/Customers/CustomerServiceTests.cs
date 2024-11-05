@@ -58,7 +58,10 @@ namespace LoanManagementSystem.Service.Unit.Tests.Customers
         public void Update_throw_exeption_when_customer_not_found_during_registeration
             (int InValidUserId)
         {
-            var customer = new CustomerBuilder().Build();
+            var customer =
+                new CustomerBuilder()
+                .WithIsActive(false)
+                .Build();
             Save(customer);
 
             var actual = () => _sut.Register(InValidUserId);

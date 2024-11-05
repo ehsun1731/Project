@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj": {}
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj": {}
   },
   "projects": {
-    "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj": {
+    "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj",
         "projectName": "LoanManagementSystem.Infrastructure",
-        "projectPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Infrastructure\\LoanManagementSystem.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\AVA\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\AVA\\Desktop\\proj\\LoanManagementSystem_Raw\\LoanManagementSystem.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\AVA\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -5,7 +5,9 @@ using LoanManagementSystem.Entities.LoanOffers;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.Exeptions;
 using LoanManagementSystem.Services.Customers.Exeptions;
-using LoanManagementSystem.TestTools.CustomerLoan;
+using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs;
+using LoanManagementSystem.TestTools.CustomerFinancialIs;
+using LoanManagementSystem.TestTools.CustomerLoans;
 using LoanManagementSystem.TestTools.Customers;
 using LoanManagementSystem.TestTools.Infrastructure.DataBaseConfig.Integration;
 using LoanManagementSystem.TestTools.LoanOffers;
@@ -16,6 +18,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Xunit;
 using static LoanManagementSystem.Entities.CustomerLoans.Contracts.CustomerLoanStatuses;
+using static LoanManagementSystem.Entities.CustomersFinancialIs.Contracts.Jobs;
 
 namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
 {
@@ -72,5 +75,231 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
             var expected = ReadContext.Set<CustomerLoan>().Any();
             expected.Should().Be(false);
         }
+        [Fact]
+        public void Update_update_customerLoan_status_if_is_delayed_equals_false_properly()
+        {
+            var customer = 
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer = 
+                new LoanOfferBuilder()
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+                .Build();
+
+            var actual= _sut.Approvment(customerLoan.Id,dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(30);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_jobtype_equals_employee_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+                .WithJobType(Job.employee)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(50);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_jobtype_equals_selfemployee_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+                .WithJobType(Job.Selfemployed)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(40);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_jobtype_equals_unemployee_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+                .WithJobType(Job.Unemployed)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(30);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_income_is_bewteen_5000000_10000000_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+                .WithIncome(7000000)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(40);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_income_is_more_than_10000000_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+                .WithIncome(11000000)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(50);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_total_loan_amount_is_less_than_50percent_of_property_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .WithTotalAmount(1)
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+               .WithProperty(100000)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(50);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_if_total_loan_amount_is_between_50percent_and_70percent_of_property_properly()
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+                .WithTotalAmount(60)
+                .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+                .Build();
+            Save(customerLoan);
+            var dto =
+                new GetFinanciallCustomerDtoBuilder()
+               .WithProperty(100)
+                .Build();
+
+            var actual = _sut.Approvment(customerLoan.Id, dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            actual.Should().Be(40);
+            expected.Status.Should().Be(CustomerLoanStatus.Rejected);
+        }
+
     }
 }
