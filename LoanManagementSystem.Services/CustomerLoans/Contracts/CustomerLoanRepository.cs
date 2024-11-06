@@ -11,6 +11,7 @@ namespace LoanManagementSystem.Services.CustomerLoans.Contracts
     {
         void Add(CustomerLoan customerLoan);
         CustomerLoan FindById(int customerLoanId);
+       
         void Update(CustomerLoan customerloan);
     }
 }

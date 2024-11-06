@@ -20,11 +20,16 @@ namespace LoanManagementSystem.TestTools.CustomerLoans
 
                 Status = CustomerLoanStatus.Pending,
                 LoanOfferId = 1,
-                CustomerId = 1
-
+                CustomerId = 1,
+                StartDate= new DateTime(2023, 11, 5, 14, 30, 0)
 
             };
 
+        }
+        public CustomerLoanBuilder WithStartDate(DateTime startDate)
+        {
+            _customerLoan.StartDate = startDate;
+            return this;
         }
         public CustomerLoanBuilder WithloanOfferId(int id)
         {
@@ -36,6 +41,7 @@ namespace LoanManagementSystem.TestTools.CustomerLoans
             _customerLoan.CustomerId = id;
             return this;
         }
+
         public CustomerLoan Build()
         {
             return _customerLoan;

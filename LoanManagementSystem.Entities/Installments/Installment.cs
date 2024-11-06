@@ -16,6 +16,6 @@ namespace LoanManagementSystem.Entities.Installments
         public DateTime DueDate { get; set; }
         public bool? IsDelayed { get; set; }
         public  int CustomerLoanId { get; set; }
-        public CustomerLoan CustomerLoan { get; set; } = new CustomerLoan();
+        public CustomerLoan CustomerLoan { get; set; } 
     }
 }

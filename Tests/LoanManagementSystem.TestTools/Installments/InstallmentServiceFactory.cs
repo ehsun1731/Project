@@ -1,5 +1,7 @@
 ﻿using LoanManagementSystem.Persistence.Ef;
+using LoanManagementSystem.Persistence.Ef.CustomerLoans;
 using LoanManagementSystem.Persistence.Ef.Installments;
+using LoanManagementSystem.Persistence.Ef.LoanOffers;
 using LoanManagementSystem.Persistence.Ef.UnitOfWorks;
 using LoanManagementSystem.Services.Installments;
 using LoanManagementSystem.Services.Installments.Contracts;
@@ -18,7 +20,14 @@ namespace LoanManagementSystem.TestTools.Installments
         {
             var unitOfWork = new EfUnitOfWork(context);
             var installmentRepository = new EFInstallmentRepository(context);
-            return new InstallmentAppService(unitOfWork,installmentRepository);
+            var loanOfferQuery = new EFLoanOfferQuery(context);
+            var customerLoanQuery = new EFCustomerLoanQuery(context);
+                
+            return new InstallmentAppService(
+                unitOfWork,
+                installmentRepository,
+                loanOfferQuery,
+                customerLoanQuery);
         }
     }
 }

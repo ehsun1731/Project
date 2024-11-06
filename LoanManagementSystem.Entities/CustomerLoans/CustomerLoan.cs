@@ -15,8 +15,8 @@ namespace LoanManagementSystem.Entities.CustomerLoans
         public int Id { get; set; }
         public CustomerLoanStatus Status { get; set; } = CustomerLoanStatus.Pending;
         public DateTime? StartDate { get; set; }
-        public int CustomerId { get; set; }
         public int LoanOfferId { get; set; }
+        public int CustomerId { get; set; }
         public List<Installment> Installments { get; set; } = [];
 
 

@@ -1,5 +1,6 @@
 ﻿using LoanManagementSystem.Entities.CustomerLoans;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
+using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.Exeptions;
 using LoanManagementSystem.Services.Customers.Contracts;
 using LoanManagementSystem.Services.Customers.Exeptions;
@@ -79,19 +80,26 @@ namespace LoanManagementSystem.Services.CustomerLoans
 
         }
 
-        public double Approvment(int customerloanId, GetFinanciallCustomerDto dto)
+        public double Approvment( int customerloanId)
+
         {
-            var customerloan = customerLoanRepository.FindById(customerloanId)
+
+            var customerLoan = customerLoanRepository.FindById(customerloanId)
                  ?? throw new CustomerLoanNotFound();
-            double loanOfferTotalAmount = 
+            var dto =
+                customerFinanciallRepository.GetByCustomerId(customerLoan.CustomerId)
+                ?? throw new Exception();
+            double loanOfferTotalAmount =
                 loanOfferRepository
-                .getTotalAmountById(customerloan.LoanOfferId);
+                .getTotalAmountById(customerLoan.LoanOfferId);///exeption benevisam
+          
+               
             bool isDelayed =
                 installmentQuery
-                .IsThereAnyDelayed(customerloan.CustomerId);
+                .IsThereAnyDelayed(customerLoan.CustomerId);
             double countOfDelayedInstalments =
                 installmentQuery
-                .CountOfDelayed(customerloan.CustomerId);
+                .CountOfDelayed(customerLoan.CustomerId);
             double rate = 
                 Rating(
                 dto,
@@ -100,14 +108,42 @@ namespace LoanManagementSystem.Services.CustomerLoans
                 countOfDelayedInstalments);
 
             if (rate<60)
-                customerloan.Status = CustomerLoanStatus.Rejected;
+                customerLoan.Status = CustomerLoanStatus.Rejected;
             if (60<rate)
-                customerloan.Status = CustomerLoanStatus.Approved;
+                customerLoan.Status = CustomerLoanStatus.Approved;
 
-            customerLoanRepository.Update(customerloan);
+            customerLoanRepository.Update(customerLoan);
             unitOfWork.Save();
             return rate;
         }
 
+        public void Refunding(int customerLoanId, UpdateStatusRefundCustomerLoanDto dto)
+        {
+            var customerLoan = customerLoanRepository.FindById(customerLoanId)
+                 ?? throw new CustomerLoanNotFound();
+            customerLoan.StartDate = dto.StartDate;
+            customerLoan.Status = CustomerLoanStatus.Refunding;
+            customerLoanRepository.Update(customerLoan);
+            unitOfWork.Save();
+
+
+        }
+
+        public void Delayed(UpdateStatusDelayedCustomerLoanDto dto)
+        {
+
+            var customerLoan = customerLoanRepository.FindById(dto.CustomerLoanId)
+                 ?? throw new CustomerLoanNotFound();
+
+            if (dto.IsDelayed)
+            {
+                customerLoan.Status = CustomerLoanStatus.Delayed;
+                customerLoanRepository.Update(customerLoan);
+                unitOfWork.Save();
+            }
+
+
+
+        }
     }
 }

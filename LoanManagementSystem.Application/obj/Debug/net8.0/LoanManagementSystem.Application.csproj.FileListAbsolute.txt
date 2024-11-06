@@ -22,3 +22,9 @@ C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj
 C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\refint\LoanManagementSystem.Application.dll
 C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.pdb
 C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\ref\LoanManagementSystem.Application.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Entities.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Services.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Services.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\bin\Debug\net8.0\LoanManagementSystem.Entities.pdb
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanManagementSystem.Application.csproj.AssemblyReference.cache
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.Application\obj\Debug\net8.0\LoanMana.A4A499FA.Up2Date

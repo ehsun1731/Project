@@ -17,7 +17,7 @@ namespace LoanManagementSystem.RestApi.CustomerLoans
         [HttpPatch("aprove")]
         public double Approvment(int customerloanId, GetFinanciallCustomerDto dto)
         {
-         var rate= service.Approvment(customerloanId, dto);
+         var rate= service.Approvment(customerloanId);
             return rate;
         }
 

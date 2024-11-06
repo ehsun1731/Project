@@ -3,6 +3,7 @@ using LoanManagementSystem.Entities.CustomerLoans;
 using LoanManagementSystem.Entities.CustomerLoans.Contracts;
 using LoanManagementSystem.Entities.LoanOffers;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
+using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.Exeptions;
 using LoanManagementSystem.Services.Customers.Exeptions;
 using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs;
@@ -22,12 +23,12 @@ using static LoanManagementSystem.Entities.CustomersFinancialIs.Contracts.Jobs;
 
 namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
 {
-    public class CustomerLoanServiceTest:BusinessIntegrationTest
+    public class CustomerLoanServiceTest : BusinessIntegrationTest
     {
         private readonly CustomerLoanService _sut;
         public CustomerLoanServiceTest()
         {
-          _sut=  CustomerLoanServiceFactory.CreatService(SetupContext);
+            _sut = CustomerLoanServiceFactory.CreatService(SetupContext);
         }
 
         [Fact]
@@ -37,8 +38,8 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
             Save(customer);
             var loanOffer = new LoanOfferBuilder().Build();
             Save(loanOffer);
-         
-            var actual = _sut.Add(customer.Id,loanOffer.Id);
+
+            var actual = _sut.Add(customer.Id, loanOffer.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             expected.Id.Should().Be(actual);
@@ -78,11 +79,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         [Fact]
         public void Update_update_customerLoan_status_if_is_delayed_equals_false_properly()
         {
-            var customer = 
+            var customer =
                 new CustomerBuilder()
                 .Build();
             Save(customer);
-            var loanOffer = 
+            var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
             Save(loanOffer);
@@ -96,7 +97,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new GetFinanciallCustomerDtoBuilder()
                 .Build();
 
-            var actual= _sut.Approvment(customerLoan.Id,dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(30);
@@ -124,7 +125,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithJobType(Job.employee)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(50);
@@ -152,7 +153,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithJobType(Job.Selfemployed)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(40);
@@ -180,7 +181,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithJobType(Job.Unemployed)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(30);
@@ -208,7 +209,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithIncome(7000000)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(40);
@@ -236,7 +237,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithIncome(11000000)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(50);
@@ -265,7 +266,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                .WithProperty(100000)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(50);
@@ -294,12 +295,52 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                .WithProperty(100)
                 .Build();
 
-            var actual = _sut.Approvment(customerLoan.Id, dto);
+            var actual = _sut.Approvment(customerLoan.Id);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             actual.Should().Be(40);
             expected.Status.Should().Be(CustomerLoanStatus.Rejected);
         }
+        [Fact]
+        public void Update_Update_customerLoan_status_to_Refunding_and_asign_startDate_properly()
+        {
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .Build();
+            Save(customerLoan);
+
+            var dto = new UpdateStatusRefundCustomerLoanDto()
+            {
+                StartDate = new DateTime(2020, 01, 01)
+            };
+            _sut.Refunding(customerLoan.Id,dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.StartDate.Should().Be(dto.StartDate);
+            expected.Status.Should().Be(CustomerLoanStatus.Refunding);
+        }
+        [Fact]
+        public void Update_Update_customerLoan_status_to_delayed_properly()
+
+        {
+            var customerLoan =
+               new CustomerLoanBuilder()
+               .Build();
+            Save(customerLoan);
+            bool isDelayed = true;
+            var dto = new UpdateStatusDelayedCustomerLoanDto()
+            {
+                IsDelayed = true,
+                CustomerLoanId = customerLoan.Id
+            };
+
+            _sut.Delayed(dto);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(CustomerLoanStatus.Delayed);
+
+        }
+
 
     }
 }
