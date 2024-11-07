@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoanManagementSystem.Persistence.Ef")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14e2163168a2c6eb164e73631cb1c75700270805")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e1b741d97ac2c6e57e438cb3f804f6f393683e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoanManagementSystem.Persistence.Ef")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoanManagementSystem.Persistence.Ef")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

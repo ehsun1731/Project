@@ -26,6 +26,7 @@ namespace LoanManagementSystem.Services.CustomerLoans
          LoanOfferRepository loanOfferRepository,
          CustomerFinanciallRepository customerFinanciallRepository,
          InstallmentQuery installmentQuery
+       
           )
         : CustomerLoanService
     {
@@ -141,9 +142,25 @@ namespace LoanManagementSystem.Services.CustomerLoans
                 customerLoanRepository.Update(customerLoan);
                 unitOfWork.Save();
             }
-
-
+            else
+                throw new Exception();
 
         }
+        public void Close(int customerLoanId,bool isClose)
+        {
+            if (isClose == false)
+                throw new Exception();
+            else
+            {
+                var customerLoan = customerLoanRepository.FindById(customerLoanId);
+                customerLoan.Status = CustomerLoanStatus.Closed;
+                customerLoanRepository.Update(customerLoan);
+                unitOfWork.Save();
+
+            }
+        }
+
+
+
     }
 }

@@ -28,5 +28,14 @@ namespace LoanManagementSystem.Persistence.Ef.Installments
                 _.CustomerLoan.CustomerId == customerId
                 && _.IsDelayed==true);
         }
+
+        public double StatusIsNotNullCount(int customerLoaId)
+        {
+             return context
+                .Set<Installment>()
+                .Count(_ => 
+                _.CustomerLoanId == customerLoaId  &&
+                _.IsDelayed != null);
+        }
     }
 }

@@ -10,5 +10,6 @@ namespace LoanManagementSystem.Services.Installments.Contracts
     {
         bool IsThereAnyDelayed(int customerId);
         double CountOfDelayed(int customerId);
+        double StatusIsNotNullCount(int customerLoanId);
     }
 }

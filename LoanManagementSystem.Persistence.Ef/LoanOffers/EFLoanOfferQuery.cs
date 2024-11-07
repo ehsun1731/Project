@@ -1,5 +1,6 @@
 ﻿using LoanManagementSystem.Entities.LoanOffers;
 using LoanManagementSystem.Services.LoanOffers.Contracts;
+using LoanManagementSystem.Services.LoanOffers.Contracts.DTOs;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -14,5 +15,18 @@ namespace LoanManagementSystem.Persistence.Ef.LoanOffers
         {
             return context.Set<LoanOffer>().Select(_ => _.DurationAsMounth).FirstOrDefault();
         }
+
+        public GetMountlyAmountDto GetMountlyAmount(int loanOfferId)
+        {
+           return context
+                .Set<LoanOffer>()
+                .Where(_ => _.Id == loanOfferId)
+                .Select(_ =>
+                new GetMountlyAmountDto() {
+                    MounthlyAmount=_.MounthlyAmount
+                }).FirstOrDefault();
+        }
+
+       
     }
 }
