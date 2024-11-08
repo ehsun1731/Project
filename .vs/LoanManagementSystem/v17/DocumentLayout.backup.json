@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}|Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\tests\\loanmanagementsystem.application.integration.tests\\customerloans\\updatestatusrefundingcustomerloancommandhandlertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}|Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.application.integration.tests\\customerloans\\updatestatusrefundingcustomerloancommandhandlertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.services\\installments\\installmentappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\installments\\installmentappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}|Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\tests\\loanmanagementsystem.application.integration.tests\\customerloans\\updatestatusdelayedcustomerloancommandhandlertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}|Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.application.integration.tests\\customerloans\\updatestatusdelayedcustomerloancommandhandlertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.services\\customerloans\\contracts\\customerloanquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customerloans\\contracts\\customerloanquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20}|LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.application\\customerloans\\handlers\\updatestatusrefundingcustomerloan\\updatestatusrefundingcustomerloancommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20}|LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj|solutionrelative:loanmanagementsystem.application\\customerloans\\handlers\\updatestatusrefundingcustomerloan\\updatestatusrefundingcustomerloancommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}|LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.persistence.ef\\customerloans\\efcustomerloanquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}|LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj|solutionrelative:loanmanagementsystem.persistence.ef\\customerloans\\efcustomerloanquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,45 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UpdateStatusDelayedCustomerLoanCommandHandlerTest.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusDelayedCustomerLoanCommandHandlerTest.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusDelayedCustomerLoanCommandHandlerTest.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusDelayedCustomerLoanCommandHandlerTest.cs*",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusDelayedCustomerLoanCommandHandlerTest.cs*",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAowEcAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "InstallmentAppService.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\Installments\\InstallmentAppService.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\Installments\\InstallmentAppService.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\Installments\\InstallmentAppService.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\Installments\\InstallmentAppService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-08T05:52:02.02Z",
+              "WhenOpened": "2024-11-08T22:04:45.196Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UpdateStatusRefundingCustomerLoanCommandHandlerTest.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusRefundingCustomerLoanCommandHandlerTest.cs",
-              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusRefundingCustomerLoanCommandHandlerTest.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusRefundingCustomerLoanCommandHandlerTest.cs*",
-              "RelativeToolTip": "Tests\\LoanManagementSystem.Application.Integration.Tests\\CustomerLoans\\UpdateStatusRefundingCustomerLoanCommandHandlerTest.cs*",
-              "ViewState": "AgIAACcAAAAAAAAAAAAmwFEAAAApAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "CustomerLoanQuery.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanQuery.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanQuery.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanQuery.cs",
+              "RelativeToolTip": "LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-08T05:26:28.71Z",
+              "WhenOpened": "2024-11-08T22:04:39.297Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "UpdateStatusRefundingCustomerLoanCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\CustomerLoans\\Handlers\\UpdateStatusRefundingCustomerloan\\UpdateStatusRefundingCustomerLoanCommandHandler.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Application\\CustomerLoans\\Handlers\\UpdateStatusRefundingCustomerloan\\UpdateStatusRefundingCustomerLoanCommandHandler.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\CustomerLoans\\Handlers\\UpdateStatusRefundingCustomerloan\\UpdateStatusRefundingCustomerLoanCommandHandler.cs*",
-              "RelativeToolTip": "LoanManagementSystem.Application\\CustomerLoans\\Handlers\\UpdateStatusRefundingCustomerloan\\UpdateStatusRefundingCustomerLoanCommandHandler.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAA/AAAAAAAAAA==",
+              "Title": "EFCustomerLoanQuery.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanQuery.cs",
+              "RelativeDocumentMoniker": "LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanQuery.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanQuery.cs",
+              "RelativeToolTip": "LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanQuery.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-08T05:26:14.813Z",
+              "WhenOpened": "2024-11-08T22:00:21.886Z",
               "EditorCaption": ""
             },
             {

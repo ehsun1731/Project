@@ -81,6 +81,9 @@ namespace LoanManagementSystem.Application.Integration.Tests.CustomerLoans
                 _.Pay(installment.Id,
                 It.Is<PayInstalmentDto>(dto =>
                 dto.PayDate == command.PayDate))).Returns( DTO);
+            _customerLoanService
+                .Setup(_ => _.Delayed(DTO));
+
 
             _sut.hanlder(installment.Id,command);
 

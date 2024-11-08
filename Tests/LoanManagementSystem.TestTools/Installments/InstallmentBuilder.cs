@@ -21,6 +21,12 @@ namespace LoanManagementSystem.TestTools.Installments
                 PaidDate = null,
             };
         }
+        public InstallmentBuilder WithpaidDate(DateTime date)
+        {
+            _installment.PaidDate = date;
+            return this;
+        }
+     
         public InstallmentBuilder WithDueDate(DateTime dateTime)
         {
             _installment.DueDate = dateTime;
@@ -31,7 +37,11 @@ namespace LoanManagementSystem.TestTools.Installments
             _installment.CustomerLoanId = customerloanId;
             return this;
         }
-
+        public InstallmentBuilder WithIsDelayed(bool isDelayed)
+        {
+            _installment.IsDelayed = isDelayed;
+            return this;
+        }
         public Installment Build()
         {
             return _installment;

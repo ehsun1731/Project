@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoanManagementSystem.Service.Unit.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66dc4e5a03aaf747e658e774267a34e55f00a902")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+661ba4ab16149f6a6757741be18e128f362f56d1")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoanManagementSystem.Service.Unit.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoanManagementSystem.Service.Unit.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

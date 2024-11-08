@@ -26,6 +26,11 @@ namespace LoanManagementSystem.TestTools.CustomerLoans
             };
 
         }
+        public CustomerLoanBuilder WithStatus(CustomerLoanStatus status)
+        {
+            _customerLoan.Status = status;
+            return this;
+        }
         public CustomerLoanBuilder WithStartDate(DateTime startDate)
         {
             _customerLoan.StartDate = startDate;

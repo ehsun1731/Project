@@ -72,6 +72,14 @@ namespace LoanManagementSystem.Application.Integration.Tests.CustomerLoans
                .WithCustomerLoanId(customerLoan.Id)
                .Build();
 
+            _customerLoanService.Setup(_ =>
+            _.Refunding(customerLoan.Id,
+            It.Is<UpdateStatusRefundCustomerLoanDto>(dto =>
+            dto.StartDate == command.StartDate)));
+            _installmentService.Setup(_ =>
+            _.AddRange(customerLoan.Id));
+
+
             _sut.Handler(customerLoan.Id,command);
 
             _customerLoanService.Verify(_ =>

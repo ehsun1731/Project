@@ -1,6 +1,7 @@
 ﻿using LoanManagementSystem.Entities.Installments;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
+using LoanManagementSystem.Services.CustomerLoans.Contracts.Exeptions;
 using LoanManagementSystem.Services.Installments.Contracts;
 using LoanManagementSystem.Services.Installments.Contracts.DTOs;
 using LoanManagementSystem.Services.Installments.Contracts.Exeptions;
@@ -26,7 +27,7 @@ namespace LoanManagementSystem.Services.Installments
         {
             var customerLoan = customerLoanQuery
                 .GetCustomerLoanStartDateAndLoanOfferId(customerLoanId)
-                ?? throw new Exception();
+                ?? throw new ThereIsNoReport();
 
             var durationAsMounth = loanOfferQuery
                 .GetDurationAsMounth(customerLoan.LoanOfferId);

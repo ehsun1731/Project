@@ -36,6 +36,11 @@ namespace LoanManagementSystem.TestTools.LoanOffers
             _loanOffer.DurationAsMounth = durationAsMounth;
             return this;
         }
+        public LoanOfferBuilder WithMonthlyAmount(double monthlyAmount)
+        {
+            _loanOffer.MounthlyAmount = monthlyAmount;
+            return this;
+        }
 
 
         public LoanOffer Build()

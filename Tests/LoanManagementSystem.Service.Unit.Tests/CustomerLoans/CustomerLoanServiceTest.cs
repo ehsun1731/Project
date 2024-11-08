@@ -93,7 +93,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
-            Save(loanOffer);
+            Save(loanOffer); 
             var customerLoan =
                 new CustomerLoanBuilder()
                 .WithCustomerId(customer.Id)
@@ -506,6 +506,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
             expected.Status.Should().Be(customerLoan.Status);
 
         }
+
 
 
 
