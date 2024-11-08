@@ -11,22 +11,24 @@ namespace LoanManagementSystem.Persistence.Ef.LoanOffers
 {
     public class EFLoanOfferQuery(EfDataContext context) : LoanOfferQuery
     {
+       
         public double GetDurationAsMounth(int loanOfferId)
         {
-            return context.Set<LoanOffer>().Select(_ => _.DurationAsMounth).FirstOrDefault();
-        }
-
-        public GetMountlyAmountDto GetMountlyAmount(int loanOfferId)
-        {
-           return context
+            return context
                 .Set<LoanOffer>()
-                .Where(_ => _.Id == loanOfferId)
-                .Select(_ =>
-                new GetMountlyAmountDto() {
-                    MounthlyAmount=_.MounthlyAmount
-                }).FirstOrDefault();
+                .Select(_ => _.DurationAsMounth)
+                .FirstOrDefault();
         }
-
-       
+        public bool IsExist(int loanOfferId)
+        {
+            return context
+                .Set<LoanOffer>()
+                .Any(_ => _.Id == loanOfferId);
     }
+
+
+
+
+
+}
 }

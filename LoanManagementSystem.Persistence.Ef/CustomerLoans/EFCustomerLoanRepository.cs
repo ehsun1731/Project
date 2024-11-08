@@ -15,12 +15,15 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
     {
         public void Add(CustomerLoan customerLoan)
         {
-            context.Set<CustomerLoan>().Add(customerLoan);
+            context
+                .Set<CustomerLoan>()
+                .Add(customerLoan);
         }
 
         public CustomerLoan? FindById(int customerLoanId)
         {
-           return context.Set<CustomerLoan>()
+           return context
+                .Set<CustomerLoan>()
                 .FirstOrDefault
                 (_ => _.Id == customerLoanId &&
                 _.Status==CustomerLoanStatus.Pending);
@@ -28,7 +31,9 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
 
         public void Update(CustomerLoan customerloan)
         {
-            context.Set<CustomerLoan>().Update(customerloan); 
+            context
+                .Set<CustomerLoan>()
+                .Update(customerloan); 
         }
     }
 }

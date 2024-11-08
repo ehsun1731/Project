@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts.Commands;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,5 +9,6 @@ namespace LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDe
 {
     public interface UpdateStatusDelayedCustomerLoanHandler
     {
+        public void hanlder(int installmentId, UpdateStatusDelayedCustomerLoanCommand command);
     }
 }

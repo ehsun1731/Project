@@ -20,12 +20,14 @@ namespace LoanManagementSystem.TestTools.CustomerFinancialIs
         {
             var unitOfWork = new EfUnitOfWork(context);
             var customerFinanaciallRepository = new EFCustomerFinancialRepository(context);
-            var customerRepository=new EFCustomerRepository(context);
-
+            var custoamerQuery = new EFCustomerQuery(context);
+            var customerFinanciallQuery = new EFCustomerFinanciallQuery(context);
             return new CustomerFinanciallAppService(
                 unitOfWork,
                 customerFinanaciallRepository,
-                customerRepository);
+                custoamerQuery,
+                customerFinanciallQuery
+                );
         }
     }
 }

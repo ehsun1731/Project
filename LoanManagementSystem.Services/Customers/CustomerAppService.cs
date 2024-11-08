@@ -26,14 +26,17 @@ namespace LoanManagementSystem.Services.Customers
                 NationalCode = dto.NationalCode,
                 PhoneNumber = dto.PhoneNumber
             };
-            customerRepository.Add(customer);
-            unitOfWork.Save();
+            customerRepository
+                .Add(customer);
+            unitOfWork
+                .Save();
                 return customer.Id;
         }
 
         public void Register(int customerId)
         {
-            var customer = customerRepository.FindById(customerId)
+            var customer = customerRepository
+                .FindById(customerId)
                   ?? throw new CustomerNotFound();
             if (
                 customer.NationalCode != null &&
@@ -41,8 +44,10 @@ namespace LoanManagementSystem.Services.Customers
                 customer.Email != null)
             {
                 customer.IsActive = true;
-                customerRepository.Update(customer);
-                unitOfWork.Save();
+                customerRepository
+                    .Update(customer);
+                unitOfWork
+                    .Save();
             }
             else throw new IncompleteCustomerInformation();
 
@@ -50,7 +55,8 @@ namespace LoanManagementSystem.Services.Customers
 
         public void Update(int id,UpdateCustomerDto dto)
         {
-            var customer = customerRepository.FindById(id)
+            var customer = customerRepository
+                .FindById(id)
                  ?? throw new CustomerNotFound();
             if (customer.IsActive == true)
             {
@@ -59,8 +65,10 @@ namespace LoanManagementSystem.Services.Customers
                 customer.NationalCode = dto.NationalCode;
                 customer.PhoneNumber = dto.PhoneNumber;
                 customer.Email = dto.Email;
-                customerRepository.Update(customer);
-                unitOfWork.Save();
+                customerRepository
+                    .Update(customer);
+                unitOfWork
+                    .Save();
             }
             else throw new CustomerIsNotRegistered();
 

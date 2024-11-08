@@ -10,7 +10,7 @@ namespace LoanManagementSystem.Services.LoanOffers.Contracts
     public interface LoanOfferRepository
     {
         void Add(LoanOffer loanOffer);
-        double getTotalAmountById(int loanOfferId);
-        bool IsExist(int loanOfferId);
+        
+      
     }
 }

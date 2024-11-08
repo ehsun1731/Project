@@ -28,7 +28,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
 
 
     [Fact]
-    public void Get_get_financiall_by_customer_id_properly()
+    public void Get_find_financiall_by_customer_id_properly()
     {
             var customer =
                 new CustomerBuilder()
@@ -40,7 +40,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
                 .Build();
             Save(customerFinancial);
 
-            var actual = _sut.GetByCustomerId(customer.Id);
+            var actual = _sut.FindByCustomerId(customer.Id);
 
             var expected = ReadContext.Set<CustomerFinancial>().Single();
             expected.Income.Should().Be(actual.Income);

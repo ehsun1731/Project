@@ -3,6 +3,7 @@ using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
 using LoanManagementSystem.Services.Installments.Contracts;
 using LoanManagementSystem.Services.Installments.Contracts.DTOs;
+using LoanManagementSystem.Services.Installments.Contracts.Exeptions;
 using LoanManagementSystem.Services.LoanOffers.Contracts;
 using LoanManagementSystem.Services.UnitOfWorks;
 using Microsoft.VisualBasic;
@@ -18,15 +19,17 @@ namespace LoanManagementSystem.Services.Installments
         UnitOfWork unitOfWork,
         InstallmentRepository installmentRepository,
         LoanOfferQuery loanOfferQuery,
-        customerLoanQuery customerLoanQuery) 
+        CustomerLoanQuery customerLoanQuery) 
         : InstallmentService
     {
         public void AddRange(int customerLoanId)
         {
-            var customerLoan = customerLoanQuery.GetCustomerLoanStartDateAndLoanOfferId(customerLoanId)
+            var customerLoan = customerLoanQuery
+                .GetCustomerLoanStartDateAndLoanOfferId(customerLoanId)
                 ?? throw new Exception();
 
-            var durationAsMounth = loanOfferQuery.GetDurationAsMounth(customerLoan.LoanOfferId);
+            var durationAsMounth = loanOfferQuery
+                .GetDurationAsMounth(customerLoan.LoanOfferId);
                 
             var startDate = customerLoan.StartDate;
             
@@ -36,14 +39,18 @@ namespace LoanManagementSystem.Services.Installments
                 var instalment = new Installment()
                 {
                     CustomerLoanId = customerLoanId,
-                    DueDate = startDate!.Value.AddMonths(i),
+                    DueDate = startDate!.Value
+                    .AddMonths(i),
                 };
-                instalments.Add(instalment);
+                instalments
+                    .Add(instalment);
                 
 
             };
-                installmentRepository.AddRange(instalments);
-                unitOfWork.Save();
+                installmentRepository
+                .AddRange(instalments);
+                unitOfWork
+                .Save();
 
             
         }
@@ -51,7 +58,7 @@ namespace LoanManagementSystem.Services.Installments
         public UpdateStatusDelayedCustomerLoanDto Pay(int installmentId, PayInstalmentDto dto)
         {
             var installment = installmentRepository.FindById(installmentId)
-                 ?? throw new Exception();
+                 ?? throw new InstalmentNotFound();
             installment.PaidDate = dto.PayDate;
             if (installment.PaidDate <= installment.DueDate)
                 installment.IsDelayed = false;

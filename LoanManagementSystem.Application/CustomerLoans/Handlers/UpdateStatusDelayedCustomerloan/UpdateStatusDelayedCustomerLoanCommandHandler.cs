@@ -21,15 +21,15 @@ namespace LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDe
     {
         public void hanlder(int installmentId, UpdateStatusDelayedCustomerLoanCommand command)
         {
-            unitOfWork.Begin();
+            unitOfWork.Begin(); 
             try
             {
                 var dto = new PayInstalmentDto()
                 {
                     PayDate = command.PayDate
                 };
-                var UpdateStatusDeyaedCustomerLoanDto = installmentService.Pay(installmentId, dto);
-                customerLoanService.Delayed(UpdateStatusDeyaedCustomerLoanDto);
+                var DTO = installmentService.Pay(installmentId, dto);
+                customerLoanService.Delayed(DTO);
             }
 
             catch (Exception e)

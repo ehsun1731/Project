@@ -99,42 +99,10 @@ namespace LoanManagementSystem.Service.Unit.Tests.LoanOffers
             var expected = ReadContext.Set<LoanOffer>().Count();
             expected.Should().Be(0);
         }
-        [Fact]
-        public void Creat_calculate_AnnualInterestRate_properly()
-        {
-
-            var actual=_sut.CalculateAnnualInterestRate(LoanType.ShortTerm);
-
-            actual.Should().Be(0.15);
-        }
-        [Fact]
-        public void Creat_calculate_MounthlyPenalty_properly()
-        {
-
-            var actual = _sut.CalculateMounthlyPenalty(100);
-
-            actual.Should().Be(2);
-        }
-        [Fact]
-        public void Creat_calculate_MountlyAmount_when_durationAsMounth_is_less_than_12_properly()
-        {
-            double totalAmount = 1200;
-            double durationAsMounth = 10;
-
-            var actual = _sut.CalculateMountlyAmount(totalAmount, durationAsMounth);
-
-            actual.Should().Be(135);
-        }
-        [Fact]
-        public void Creat_calculate_MountlyAmount_when_durationAsMounth_is_more_than_12_properly()
-        {
-            double totalAmount = 1200;
-            double durationAsMounth = 100;
-
-            var actual = _sut.CalculateMountlyAmount(totalAmount, durationAsMounth);
-
-            actual.Should().Be(32);
-        }
+    
+      
+     
+    
 
 
     }

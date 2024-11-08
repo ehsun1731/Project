@@ -17,31 +17,6 @@ namespace LoanManagementSystem.Services.LoanOffers
         LoanOfferRepository loanOfferRepository) : LoanOfferService
     {
 
-        public double CalculateAnnualInterestRate(LoanType type)
-        {
-            if (type == LoanType.ShortTerm)
-                return 0.15;
-            else
-                return 0.20;
-        }
-        public double CalculateMountlyAmount(
-            double totalAmount,
-            double durationAsMounth)
-        {
-            if (durationAsMounth <= 12)
-            {
-                return ((0.15 / 12) * totalAmount) + (totalAmount / durationAsMounth);
-            }
-            else
-            {
-                return ((0.20 / 12) * totalAmount) + (totalAmount / durationAsMounth);
-            }
-
-        }
-        public double CalculateMounthlyPenalty(double mounthlyAmount)
-        {
-            return (0.02 * mounthlyAmount);
-        }
 
 
         public int Add(AddLoanOfferDto dto)
@@ -57,15 +32,40 @@ namespace LoanManagementSystem.Services.LoanOffers
                 TotalAmount = dto.TotalAmount,
                 MounthlyAmount = CalculateMountlyAmount(dto.TotalAmount, dto.DurationAsMounth),
                 AnnualInterestRate = CalculateAnnualInterestRate(dto.Type),
-                MountlyPenalty = CalculateMounthlyPenalty
-                (CalculateMountlyAmount
-                (dto.TotalAmount,
+                MountlyPenalty = CalculateMounthlyPenalty(
+                    CalculateMountlyAmount(
+                    dto.TotalAmount,
                 dto.DurationAsMounth))
             };
 
             loanOfferRepository.Add(loanOffer);
             unitOfWork.Save();
             return loanOffer.Id;
+        }
+        private double CalculateAnnualInterestRate(LoanType type)
+        {
+            if (type == LoanType.ShortTerm)
+                return 0.15;
+            else
+                return 0.20;
+        }
+        private double CalculateMountlyAmount(
+            double totalAmount,
+            double durationAsMounth)
+        {
+            if (durationAsMounth <= 12)
+            {
+                return ((0.15 / 12) * totalAmount) + (totalAmount / durationAsMounth);
+            }
+            else
+            {
+                return ((0.20 / 12) * totalAmount) + (totalAmount / durationAsMounth);
+            }
+
+        }
+        private double CalculateMounthlyPenalty(double mounthlyAmount)
+        {
+            return (0.02 * mounthlyAmount);
         }
     }
 }

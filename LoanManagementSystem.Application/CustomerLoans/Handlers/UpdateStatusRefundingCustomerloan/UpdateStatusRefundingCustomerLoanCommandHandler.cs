@@ -15,7 +15,8 @@ namespace LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomer
     public class UpdateStatusRefundingCustomerLoanCommandHandler (
         UnitOfWork unitOfWork,
         InstallmentService installmentService,
-        CustomerLoanService customerLoanService) :UpdateStatusRefundingCustomerloanHandler
+        CustomerLoanService customerLoanService) : UpdateStatusRefundingCustomerloanHandler
+
     {
         public void Handler(int customerLoanId,UpdateStatusRefundingCustomerLoanCommand command)
         {

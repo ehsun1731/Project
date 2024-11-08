@@ -13,17 +13,25 @@ namespace LoanManagementSystem.Persistence.Ef.Installments
     {
         public void AddRange(List<Installment> instalments)
         {
-            context.Set<Installment>().AddRange(instalments);
+            context
+                .Set<Installment>()
+                .AddRange(instalments);
         }
 
         public Installment FindById(int installmentId)
         {
-           return context.Set<Installment>().FirstOrDefault(_ => _.Id == installmentId);
+           return context
+                .Set<Installment>()
+                .FirstOrDefault(
+               _ => 
+               _.Id == installmentId);
         }
 
         public void Update(Installment installment)
         {
-            context.Set<Installment>().Update(installment);
+            context
+                .Set<Installment>()
+                .Update(installment);
         }
     }
 }

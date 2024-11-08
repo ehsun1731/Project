@@ -2,9 +2,10 @@
 
 namespace LoanManagementSystem.Services.CustomerLoans.Contracts
 {
-    public interface customerLoanQuery
+    public interface CustomerLoanQuery
     {
         public GetCustomerLoanStartDateAndLoanOfferIdDto GetCustomerLoanStartDateAndLoanOfferId(int customerLoanId);
         public bool IsClose(int customerLoanId);
+        public double Rate(int customerLoanId);
     }
 }

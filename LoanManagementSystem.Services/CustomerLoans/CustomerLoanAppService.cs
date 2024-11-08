@@ -22,19 +22,18 @@ namespace LoanManagementSystem.Services.CustomerLoans
     public class CustomerLoanAppService(
         UnitOfWork unitOfWork,
         CustomerLoanRepository customerLoanRepository,
-        CustomerRepository customerRepository,
-         LoanOfferRepository loanOfferRepository,
-         CustomerFinanciallRepository customerFinanciallRepository,
-         InstallmentQuery installmentQuery
+        CustomerLoanQuery customerLoanQuery,
+        CustomerQuery customerQuery,
+        LoanOfferQuery loanOfferQuery
        
           )
         : CustomerLoanService
     {
         public int Add(int customerId, int loanOfferId)
         {
-            if (!customerRepository.IsExist(customerId))
+            if (!customerQuery.IsExist(customerId))
                 throw new CustomerNotFound();
-            if (!loanOfferRepository.IsExist(loanOfferId))
+            if (!loanOfferQuery.IsExist(loanOfferId))
                 throw new LoanOfferNotFound();
 
             var customerLoan = new CustomerLoan()
@@ -42,71 +41,28 @@ namespace LoanManagementSystem.Services.CustomerLoans
                 CustomerId=customerId,
                 LoanOfferId=loanOfferId
             };
-            customerLoanRepository.Add(customerLoan);
-            unitOfWork.Save();
+            customerLoanRepository
+                .Add(customerLoan);
+            unitOfWork
+                .Save();
             return customerLoan.Id;
 
         }
 
-        private double Rating(GetFinanciallCustomerDto dto,
-            double LoanOfferTotalAmount,
-            bool isDelayed,
-            double DelayedInstalmentsCount)
-        {
-            double propertyRate = 0;
-            double incomeRate = 0;
-            double jobRate = 0;
-            double totalRate = 0;
-            
-
-            if (dto.JobType == Job.employee)
-                jobRate = 20;
-            else if (dto.JobType == Job.Selfemployed)
-                jobRate = 10;
-            if (dto.Income >= 10000000)
-                incomeRate = 20;
-            else if (5000000 < dto.Income && dto.Income < 10000000)
-                incomeRate = 10;
-            if (LoanOfferTotalAmount < dto.Property * 0.2)
-                propertyRate = 20;
-            if (dto.Property * 0.5 < LoanOfferTotalAmount && LoanOfferTotalAmount < dto.Property * 0.7)
-                propertyRate = 10;
-            totalRate = propertyRate + incomeRate + jobRate;
-            if (isDelayed == false)
-                totalRate += 30;
-            totalRate -= DelayedInstalmentsCount * 5;
-
-            return totalRate;
-
-
-        }
+        
 
         public double Approvment( int customerloanId)
 
         {
 
-            var customerLoan = customerLoanRepository.FindById(customerloanId)
+            var customerLoan = customerLoanRepository
+                .FindById(customerloanId)
                  ?? throw new CustomerLoanNotFound();
-            var dto =
-                customerFinanciallRepository.GetByCustomerId(customerLoan.CustomerId)
-                ?? throw new Exception();
-            double loanOfferTotalAmount =
-                loanOfferRepository
-                .getTotalAmountById(customerLoan.LoanOfferId);///exeption benevisam
           
-               
-            bool isDelayed =
-                installmentQuery
-                .IsThereAnyDelayed(customerLoan.CustomerId);
-            double countOfDelayedInstalments =
-                installmentQuery
-                .CountOfDelayed(customerLoan.CustomerId);
             double rate = 
-                Rating(
-                dto,
-                loanOfferTotalAmount, 
-                isDelayed,
-                countOfDelayedInstalments);
+               customerLoanQuery
+                .Rate(customerloanId);
+          
 
             if (rate<60)
                 customerLoan.Status = CustomerLoanStatus.Rejected;
@@ -120,7 +76,8 @@ namespace LoanManagementSystem.Services.CustomerLoans
 
         public void Refunding(int customerLoanId, UpdateStatusRefundCustomerLoanDto dto)
         {
-            var customerLoan = customerLoanRepository.FindById(customerLoanId)
+            var customerLoan = customerLoanRepository
+                .FindById(customerLoanId)
                  ?? throw new CustomerLoanNotFound();
             customerLoan.StartDate = dto.StartDate;
             customerLoan.Status = CustomerLoanStatus.Refunding;
@@ -133,28 +90,36 @@ namespace LoanManagementSystem.Services.CustomerLoans
         public void Delayed(UpdateStatusDelayedCustomerLoanDto dto)
         {
 
-            var customerLoan = customerLoanRepository.FindById(dto.CustomerLoanId)
+            var customerLoan = customerLoanRepository
+                .FindById(dto.CustomerLoanId)
                  ?? throw new CustomerLoanNotFound();
 
             if (dto.IsDelayed)
             {
                 customerLoan.Status = CustomerLoanStatus.Delayed;
-                customerLoanRepository.Update(customerLoan);
+                customerLoanRepository
+                    .Update(customerLoan);
                 unitOfWork.Save();
             }
             else
-                throw new Exception();
+                throw new PaymentIsInTime();
 
         }
-        public void Close(int customerLoanId,bool isClose)
+        public void Close(int customerLoanId)
         {
+            var isClose = 
+                customerLoanQuery
+                .IsClose(customerLoanId);
             if (isClose == false)
-                throw new Exception();
-            else
+                throw new AccountNotSettled();
+            else if(isClose==true)
             {
-                var customerLoan = customerLoanRepository.FindById(customerLoanId);
+                var customerLoan = customerLoanRepository
+                    .FindById(customerLoanId)
+                    ?? throw new CustomerLoanNotFound();
                 customerLoan.Status = CustomerLoanStatus.Closed;
-                customerLoanRepository.Update(customerLoan);
+                customerLoanRepository
+                    .Update(customerLoan);
                 unitOfWork.Save();
 
             }

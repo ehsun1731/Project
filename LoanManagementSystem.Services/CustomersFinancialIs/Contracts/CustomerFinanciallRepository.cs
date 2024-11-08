@@ -12,8 +12,8 @@ namespace LoanManagementSystem.Services.CustomersFinancialIs.Contracts
     {
         void Add(CustomerFinancial customerFinanciall);
         CustomerFinancial FindByCustomerId(int customerId);
-        GetFinanciallCustomerDto GetByCustomerId(int customerId);
-        bool IsCustomerFinanciallExist(int customerId);
+        
+       
         void Update(CustomerFinancial customerFinanciall);
     }
 }

@@ -1,6 +1,7 @@
 ﻿using FluentAssertions;
 using LoanManagementSystem.Entities.CustomerLoans;
 using LoanManagementSystem.Entities.CustomerLoans.Contracts;
+using LoanManagementSystem.Entities.Installments;
 using LoanManagementSystem.Entities.LoanOffers;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
@@ -11,6 +12,7 @@ using LoanManagementSystem.TestTools.CustomerFinancialIs;
 using LoanManagementSystem.TestTools.CustomerLoans;
 using LoanManagementSystem.TestTools.Customers;
 using LoanManagementSystem.TestTools.Infrastructure.DataBaseConfig.Integration;
+using LoanManagementSystem.TestTools.Installments;
 using LoanManagementSystem.TestTools.LoanOffers;
 using System;
 using System.Collections.Generic;
@@ -83,6 +85,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerBuilder()
                 .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
@@ -93,9 +100,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -110,6 +119,12 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerBuilder()
                 .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithJobType(Job.employee)
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
@@ -120,10 +135,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-                .WithJobType(Job.employee)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -138,6 +154,12 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerBuilder()
                 .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithJobType(Job.Selfemployed)
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
@@ -148,10 +170,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-                .WithJobType(Job.Selfemployed)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -166,6 +189,12 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerBuilder()
                 .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithJobType(Job.Unemployed)
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
@@ -176,10 +205,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-                .WithJobType(Job.Unemployed)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -194,6 +224,12 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerBuilder()
                 .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithIncome(7000000)
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
@@ -204,10 +240,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-                .WithIncome(7000000)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -219,9 +256,15 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         public void Update_update_customerLoan_status_if_income_is_more_than_10000000_properly()
         {
             var customer =
-                new CustomerBuilder()
-                .Build();
+               new CustomerBuilder()
+               .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithIncome(11000000)
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .Build();
@@ -232,10 +275,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-                .WithIncome(11000000)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -250,6 +294,12 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerBuilder()
                 .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithCustomerId(customer.Id)
+                .WithProperty(100000)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .WithTotalAmount(1)
@@ -261,10 +311,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-               .WithProperty(100000)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
+
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -276,9 +327,15 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         public void Update_update_customerLoan_status_if_total_loan_amount_is_between_50percent_and_70percent_of_property_properly()
         {
             var customer =
-                new CustomerBuilder()
-                .Build();
+               new CustomerBuilder()
+               .Build();
             Save(customer);
+            var customerFinanciall =
+                new CustomerFinanciallBuilder()
+                .WithProperty(100)
+                .WithCustomerId(customer.Id)
+                .Build();
+            Save(customerFinanciall);
             var loanOffer =
                 new LoanOfferBuilder()
                 .WithTotalAmount(60)
@@ -290,10 +347,10 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 .WithloanOfferId(loanOffer.Id)
                 .Build();
             Save(customerLoan);
-            var dto =
-                new GetFinanciallCustomerDtoBuilder()
-               .WithProperty(100)
+            var insttalment = new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
                 .Build();
+            Save(insttalment);
 
             var actual = _sut.Approvment(customerLoan.Id);
 
@@ -308,17 +365,36 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                 new CustomerLoanBuilder()
                 .Build();
             Save(customerLoan);
-
             var dto = new UpdateStatusRefundCustomerLoanDto()
             {
                 StartDate = new DateTime(2020, 01, 01)
             };
-            _sut.Refunding(customerLoan.Id,dto);
+            _sut.Refunding(customerLoan.Id, dto);
 
             var expected = ReadContext.Set<CustomerLoan>().Single();
             expected.StartDate.Should().Be(dto.StartDate);
             expected.Status.Should().Be(CustomerLoanStatus.Refunding);
         }
+        [Theory]
+        [InlineData(-1)]
+        public void Update_throw_expetion_during_Refunding_when_customerLoan_not_found(int invalidCustomerLoanId)
+        {
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .Build();
+            Save(customerLoan);
+            var dto = new UpdateStatusRefundCustomerLoanDto()
+            {
+                StartDate = new DateTime(2020, 01, 01)
+            };
+
+            var actual = () => _sut.Refunding(invalidCustomerLoanId, dto);
+
+            actual.Should().ThrowExactly<CustomerLoanNotFound>();
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(customerLoan.Status);
+        }
+
         [Fact]
         public void Update_Update_customerLoan_status_to_delayed_properly()
 
@@ -327,7 +403,6 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
                new CustomerLoanBuilder()
                .Build();
             Save(customerLoan);
-            bool isDelayed = true;
             var dto = new UpdateStatusDelayedCustomerLoanDto()
             {
                 IsDelayed = true,
@@ -340,6 +415,101 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
             expected.Status.Should().Be(CustomerLoanStatus.Delayed);
 
         }
+        [Theory]
+        [InlineData(-1)]
+        public void Update_throw_exeption_during_update_status_to_delayed_when_coustomerLoan_not_found_properly(int invalidCustomerLoanId)
+        {
+            var customerLoan =
+               new CustomerLoanBuilder()
+               .Build();
+            Save(customerLoan); var dto = new UpdateStatusDelayedCustomerLoanDto()
+            {
+                IsDelayed = true,
+                CustomerLoanId = invalidCustomerLoanId
+            };
+
+            var actual = () => _sut.Delayed(dto);
+
+            actual.Should().ThrowExactly<CustomerLoanNotFound>();
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(customerLoan.Status);
+
+        }
+        [Fact]
+        public void Update_throw_exeption_during_update_status_to_delayed_when_Payment_doesnt_have_delay_properly()
+        {
+            var customerLoan =
+               new CustomerLoanBuilder()
+               .Build();
+            Save(customerLoan)
+                ; var dto = new UpdateStatusDelayedCustomerLoanDto()
+            {
+                IsDelayed = false,
+                CustomerLoanId = customerLoan.Id
+            };
+
+            var actual = () => _sut.Delayed(dto);
+
+            actual.Should().ThrowExactly<PaymentIsInTime>();
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(customerLoan.Status);
+
+        }
+        [Fact]
+        public void Update_update_customerLoan_status_close_properly()
+        {
+            var customerLoan =
+              new CustomerLoanBuilder()
+              .Build();
+            Save(customerLoan);
+
+            _sut.Close(customerLoan.Id);
+
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(CustomerLoanStatus.Closed);
+
+        }
+        [Theory]
+        [InlineData(-1)]
+        public void Update_throw_exeption_when_customerloan_not_found_during_update_customerLoan_status_close_properly(int invalidCustomerLoanId)
+        {
+            var customerLoan =
+              new CustomerLoanBuilder()
+              .Build();
+            Save(customerLoan);
+
+             var actual=()=>_sut.Close(invalidCustomerLoanId);
+
+            actual.Should().ThrowExactly<CustomerLoanNotFound>();
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(customerLoan.Status);
+
+        }
+        [Fact]
+        public void Update_throw_exeption_when_AccountNotSettled_update_customerLoan_status_close_properly()
+        {
+            var loanOffer =
+               new LoanOfferBuilder()
+               .WithTotalAmount(10000000000)
+               .Build();
+            Save(loanOffer);
+            var customerLoan =
+              new CustomerLoanBuilder()
+              .WithloanOfferId(loanOffer.Id)
+              .Build();
+            Save(customerLoan);
+
+            var actual = () => _sut.Close(customerLoan.Id);
+
+            actual.Should().ThrowExactly<AccountNotSettled>();
+            var expected = ReadContext.Set<CustomerLoan>().Single();
+            expected.Status.Should().Be(customerLoan.Status);
+
+        }
+
+
+
+
 
 
     }

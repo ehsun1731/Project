@@ -11,10 +11,6 @@ namespace LoanManagementSystem.Services.LoanOffers.Contracts
     public interface LoanOfferService
     {
         int Add(AddLoanOfferDto dto);
-        public double CalculateAnnualInterestRate(LoanType type);
-        public double CalculateMountlyAmount(
-           double totalAmount,
-           double durationAsMounth);
-        public double CalculateMounthlyPenalty(double mounthlyAmount);
+       
     }
 }

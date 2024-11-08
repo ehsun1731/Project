@@ -19,7 +19,7 @@ namespace LoanManagementSystem.TestTools.CustomerFinancialIs
             {
 
                 Income = 1,
-                JobType = Job.employee,
+                JobType = Job.Unemployed,
                 Property = 1,
                 CustomerId = 1
 

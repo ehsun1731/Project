@@ -17,7 +17,7 @@ namespace LoanManagementSystem.TestTools.Installments
             {
                 CustomerLoanId = 1,
                 DueDate = new DateTime(2020, 1, 1),
-                IsDelayed = null,
+                IsDelayed = false,
                 PaidDate = null,
             };
         }

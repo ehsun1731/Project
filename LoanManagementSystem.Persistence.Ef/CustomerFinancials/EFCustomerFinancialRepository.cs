@@ -14,12 +14,16 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
     {
         public void Add(CustomerFinancial customerFinanciall)
         {
-            context.Set<CustomerFinancial>().Add(customerFinanciall);
+            context
+                .Set<CustomerFinancial>()
+                .Add(customerFinanciall);
         }
 
         public CustomerFinancial? FindByCustomerId(int customerId)
         {
-            return context.Set<CustomerFinancial>().SingleOrDefault(_ => _.CustomerId == customerId);
+            return context
+                .Set<CustomerFinancial>()
+                .SingleOrDefault(_ => _.CustomerId == customerId);
         }
 
         public GetFinanciallCustomerDto GetByCustomerId(int customerId)
@@ -35,14 +39,13 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
            
         }
 
-        public bool IsCustomerFinanciallExist(int customerId)
-        {
-           return context.Set<CustomerFinancial>().Any(_ => _.CustomerId == customerId);
-        }
+       
 
         public void Update(CustomerFinancial customerFinanciall)
         {
-            context.Set<CustomerFinancial>().Update(customerFinanciall);
+            context
+                .Set<CustomerFinancial>()
+                .Update(customerFinanciall);
         }
     }
 }

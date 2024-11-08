@@ -1,6 +1,9 @@
 ﻿using FluentAssertions;
+using FluentAssertions.Extensions;
+using LoanManagementSystem.Entities.CustomerLoans;
 using LoanManagementSystem.Entities.Installments;
 using LoanManagementSystem.Services.Installments.Contracts;
+using LoanManagementSystem.Services.Installments.Contracts.Exeptions;
 using LoanManagementSystem.TestTools.CustomerLoans;
 using LoanManagementSystem.TestTools.Customers;
 using LoanManagementSystem.TestTools.Infrastructure.DataBaseConfig.Integration;
@@ -84,7 +87,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.Installments
 
             var actual = _sut.Pay(installment.Id, dto);
 
-            actual.Should().Be(false);
+            actual.IsDelayed.Should().Be(false);
             var expected = ReadContext.Set<Installment>().Single();
             expected.IsDelayed.Should().Be(false);
             expected.PaidDate.Should().Be(dto.PayDate);
@@ -121,11 +124,46 @@ namespace LoanManagementSystem.Service.Unit.Tests.Installments
 
             var actual = _sut.Pay(installment.Id, dto);
 
-            actual.Should().Be(true);
+            actual.IsDelayed.Should().Be(true);
             var expected = ReadContext.Set<Installment>().Single();
             expected.IsDelayed.Should().Be(true);
             expected.PaidDate.Should().Be(dto.PayDate);
 
         }
+
+        [Theory]
+        [InlineData(-1)]
+        public void Update_throw_exeption_during_pay_when_installment_not_found(int invalidInstallmentId)
+        {
+            var dto =
+                new PayInstallmentDtoBuilder()
+                 .Build();
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var loanOffer =
+                new LoanOfferBuilder()
+               .Build();
+            Save(loanOffer);
+            var customerLoan =
+                new CustomerLoanBuilder()
+                .WithCustomerId(customer.Id)
+                .WithloanOfferId(loanOffer.Id)
+               .Build();
+            Save(customerLoan);
+            var installment =
+                new InstallmentBuilder()
+                .WithCustomerLoanId(customerLoan.Id)
+                .Build();
+            Save(installment);
+
+            var actual = () => _sut.Pay(invalidInstallmentId,dto);
+
+            actual.Should().ThrowExactly<InstalmentNotFound>();
+            var expected = ReadContext.Set<Installment>().Single();
+            expected.IsDelayed.Should().Be(installment.IsDelayed);
+        }
+
     }
 }

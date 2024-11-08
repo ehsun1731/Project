@@ -8,8 +8,6 @@ namespace LoanManagementSystem.Services.Installments.Contracts
 {
     public interface InstallmentQuery
     {
-        bool IsThereAnyDelayed(int customerId);
-        double CountOfDelayed(int customerId);
-        double StatusIsNotNullCount(int customerLoanId);
+      
     }
 }
