@@ -6,6 +6,7 @@ using LoanManagementSystem.Services.LoanOffers.Contracts.DTOs;
 using LoanManagementSystem.Services.LoanOffers.Contracts.Exeptions;
 using LoanManagementSystem.TestTools.Infrastructure.DataBaseConfig.Integration;
 using LoanManagementSystem.TestTools.LoanOffers;
+using Microsoft.AspNetCore.Components.Web;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -99,11 +100,60 @@ namespace LoanManagementSystem.Service.Unit.Tests.LoanOffers
             var expected = ReadContext.Set<LoanOffer>().Count();
             expected.Should().Be(0);
         }
-    
-      
-     
-    
+        [Theory]
+        [InlineData(0)]
+        public void Creat_throw_exeption_when_enumtype_is_out_of_range(int invalidEnumType)
+        {
+            var dto =
+               new AddLoanOfferDtoBuilder()
+               .WithType(invalidEnumType)
+               .Build();
+
+            var actual = () => _sut.Add(dto);
+
+            actual.Should().ThrowExactly<InvalidInformation>();
+            var expected = ReadContext.Set<LoanOffer>().Count();
+            expected.Should().Be(0);
+
+        }
+        [Theory]
+        [InlineData(0)]
+        public void Creat_throw_exeption_when_DurationAsMonth_is_0(double invalidDurationAsMonth)
+        {
+            var dto =
+                new AddLoanOfferDtoBuilder()
+             .WithDurationAsMounth(invalidDurationAsMonth)
+                .Build();
+
+            var actual = () => _sut.Add(dto);
+
+            actual.Should().ThrowExactly<InvalidInformation>();
+            var expected = ReadContext.Set<LoanOffer>().Count();
+            expected.Should().Be(0);
+
+        }
+
+        [Theory]
+        [InlineData(0)]
+        public void Creat_throw_exeption_when_totalAmount_is_0(double invalidTotalAmount)
+        {
+            var dto =
+                new AddLoanOfferDtoBuilder()
+               .WithTotalAmount(invalidTotalAmount)
+                .Build();
+
+            var actual = () => _sut.Add(dto);
+
+            actual.Should().ThrowExactly<InvalidInformation>();
+            var expected = ReadContext.Set<LoanOffer>().Count();
+            expected.Should().Be(0);
+
+        }
+
 
 
     }
+
+
 }
+

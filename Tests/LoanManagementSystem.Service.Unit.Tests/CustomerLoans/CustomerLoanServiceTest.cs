@@ -363,6 +363,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         {
             var customerLoan =
                 new CustomerLoanBuilder()
+                .WithStatus(CustomerLoanStatus.Approved)
                 .Build();
             Save(customerLoan);
             var dto = new UpdateStatusRefundCustomerLoanDto()
@@ -401,6 +402,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         {
             var customerLoan =
                new CustomerLoanBuilder()
+               .WithStatus(CustomerLoanStatus.Refunding)
                .Build();
             Save(customerLoan);
             var dto = new UpdateStatusDelayedCustomerLoanDto()
@@ -440,6 +442,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         {
             var customerLoan =
                new CustomerLoanBuilder()
+               .WithStatus(CustomerLoanStatus.Refunding)
                .Build();
             Save(customerLoan)
                 ; var dto = new UpdateStatusDelayedCustomerLoanDto()
@@ -460,6 +463,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerLoans
         {
             var customerLoan =
               new CustomerLoanBuilder()
+              .WithStatus(CustomerLoanStatus.Refunding)
               .Build();
             Save(customerLoan);
 

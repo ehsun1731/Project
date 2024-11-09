@@ -14,15 +14,15 @@ namespace LoanManagementSystem.RestApi.Customers
         {
             return service.Add(dto);
         }
-        [HttpPatch("{customerId}/Registeration")]
-        public void Registeration([FromRoute] int customerId)
-        {
-            service.Register(customerId);
-        }
         [HttpPatch]
         public void Update(int id, UpdateCustomerDto dto)
         {
             service.Update(id, dto);
+        }
+        [HttpPatch("/Registeration")]
+        public void Registeration( int customerId)
+        {
+            service.Register(customerId);
         }
 
 

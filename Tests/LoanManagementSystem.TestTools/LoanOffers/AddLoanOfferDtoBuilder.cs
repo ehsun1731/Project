@@ -29,6 +29,11 @@ namespace LoanManagementSystem.TestTools.LoanOffers
             _dto.DurationAsMounth = durationAsMounth;
             return this;
         }
+        public AddLoanOfferDtoBuilder WithType(int type)
+        {
+            _dto.Type = (LoanType)type; 
+            return this;
+        }
         public AddLoanOfferDtoBuilder WithType(LoanType type)
         {
             _dto.Type = type;

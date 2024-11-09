@@ -47,9 +47,9 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
             expected.Property.Should().Be(actual.Property);
             expected.JobType.Should().Be(actual.JobType);
 
-
-
     }
+       
+
 
 
 

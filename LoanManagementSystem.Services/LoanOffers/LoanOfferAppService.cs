@@ -21,6 +21,8 @@ namespace LoanManagementSystem.Services.LoanOffers
 
         public int Add(AddLoanOfferDto dto)
         {
+            if (dto.DurationAsMounth == 0 || dto.TotalAmount == 0|| !Enum.IsDefined(typeof(LoanType), dto.Type))
+                throw new InvalidInformation();
             if (dto.Type == LoanType.ShortTerm && dto.DurationAsMounth > 12)
                 throw new InvalidDurationAsMounth();
             if (dto.Type == LoanType.LongTerm && dto.DurationAsMounth <= 12)

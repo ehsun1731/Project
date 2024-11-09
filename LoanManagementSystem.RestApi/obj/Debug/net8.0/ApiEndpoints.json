@@ -2,7 +2,7 @@
   {
     "ContainingType": "LoanManagementSystem.RestApi.CustomersFinancials.CustomerFinanciallController",
     "Method": "Creat",
-    "RelativePath": "api/ CustomerFinancialls/{customerId}",
+    "RelativePath": "api/ CustomerFinancialls",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
@@ -10,7 +10,7 @@
       {
         "Name": "customerId",
         "Type": "System.Int32",
-        "IsRequired": true
+        "IsRequired": false
       },
       {
         "Name": "dto",
@@ -33,7 +33,7 @@
   {
     "ContainingType": "LoanManagementSystem.RestApi.CustomersFinancials.CustomerFinanciallController",
     "Method": "Update",
-    "RelativePath": "api/ CustomerFinancialls/{customerId}",
+    "RelativePath": "api/ CustomerFinancialls",
     "HttpMethod": "PATCH",
     "IsController": true,
     "Order": 0,
@@ -41,7 +41,7 @@
       {
         "Name": "customerId",
         "Type": "System.Int32",
-        "IsRequired": true
+        "IsRequired": false
       },
       {
         "Name": "dto",
@@ -53,68 +53,6 @@
       {
         "Type": "System.Void",
         "MediaTypes": [],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
-    "Method": "Creat",
-    "RelativePath": "api/CustomerLoans",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "customerId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "loanOfferId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Int32",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
-    "Method": "Approvment",
-    "RelativePath": "api/CustomerLoans/aprove",
-    "HttpMethod": "PATCH",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "customerloanId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "dto",
-        "Type": "LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs.GetFinanciallCustomerDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Double",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
         "StatusCode": 200
       }
     ]
@@ -147,15 +85,20 @@
   },
   {
     "ContainingType": "LoanManagementSystem.RestApi.Customers.CustomerController",
-    "Method": "Registeration",
-    "RelativePath": "api/Customers/{customerId}/active",
+    "Method": "Update",
+    "RelativePath": "api/Customers",
     "HttpMethod": "PATCH",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "customerId",
+        "Name": "id",
         "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "dto",
+        "Type": "LoanManagementSystem.Services.Customers.Contracts.DTOs.UpdateCustomerDto",
         "IsRequired": true
       }
     ],
@@ -189,6 +132,241 @@
           "application/json",
           "text/json"
         ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "Approvment",
+    "RelativePath": "AproveOrReject",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerloanId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Double",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "Close",
+    "RelativePath": "Close",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerLoanId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "ClosedCustomerLoansReport",
+    "RelativePath": "ClosedCustomerLoansReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs.ClosedCustomerLoansDtos, LoanManagementSystem.Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.Installments.InstallmentsController",
+    "Method": "UpdateStatusDelayedInstallmentHandler",
+    "RelativePath": "Delay",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "installmentId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "command",
+        "Type": "LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts.Commands.UpdateStatusDelayedCustomerLoanCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "GetRefundingAndDelayedReport",
+    "RelativePath": "GetRefundingAndDelayedReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs.GetCustomerLoanRefundingAndDelayedDto, LoanManagementSystem.Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "HighRiskCustomersReport",
+    "RelativePath": "HighRiskCustomersReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[LoanManagementSystem.Persistence.Ef.CustomerLoans.HighRiskCustomersDto, LoanManagementSystem.Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "MonthlyIncomeReport",
+    "RelativePath": "MonthlyIncomeReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs.MounthlyIncomeReportDto, LoanManagementSystem.Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "Creat",
+    "RelativePath": "Pending",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "loanOfferId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Int32",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
+    "Method": "Refunding",
+    "RelativePath": "Refunding",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerLoanId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "command",
+        "Type": "LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts.DTOs.UpdateStatusRefundingCustomerLoanCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "LoanManagementSystem.RestApi.Customers.CustomerController",
+    "Method": "Registeration",
+    "RelativePath": "Registeration",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
         "StatusCode": 200
       }
     ]

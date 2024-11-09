@@ -5,19 +5,19 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace LoanManagementSystem.RestApi.CustomersFinancials
 {
-    [Route("api/ CustomerFinancialls")]
     [ApiController]
+    [Route("api/ CustomerFinancialls")]
     public class CustomerFinanciallController(CustomerFinanciallService service) : ControllerBase
     {
 
-        [HttpPost("{customerId}")]
-        public int Creat([FromRoute]int customerId,[FromBody]AddCustomerFinanciallDto dto)
+        [HttpPost]
+        public int Creat(int customerId, AddCustomerFinanciallDto dto)
         {
             return service.Add(customerId, dto);
         }
 
-        [HttpPatch("{customerId}")]
-        public void Update([FromRoute]int customerId, [FromBody] UpdateCustomerFinanciallDto dto)
+        [HttpPatch]
+        public void Update(int customerId,  UpdateCustomerFinanciallDto dto)
         {
             service.Update(customerId, dto);
         }

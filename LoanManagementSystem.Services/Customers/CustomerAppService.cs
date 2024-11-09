@@ -30,7 +30,7 @@ namespace LoanManagementSystem.Services.Customers
                 .Add(customer);
             unitOfWork
                 .Save();
-                return customer.Id;
+            return customer.Id;
         }
 
         public void Register(int customerId)
@@ -38,39 +38,36 @@ namespace LoanManagementSystem.Services.Customers
             var customer = customerRepository
                 .FindById(customerId)
                   ?? throw new CustomerNotFound();
-            if (
-                customer.NationalCode != null &&
-                customer.PhoneNumber != null &&
-                customer.Email != null)
-            {
-                customer.IsActive = true;
-                customerRepository
-                    .Update(customer);
-                unitOfWork
-                    .Save();
-            }
-            else throw new IncompleteCustomerInformation();
+            if (string.IsNullOrWhiteSpace(customer.NationalCode) ||
+                string.IsNullOrWhiteSpace(customer.PhoneNumber) ||
+                string.IsNullOrWhiteSpace(customer.Email))
+                throw new IncompleteCustomerInformation();
+
+            customer.IsActive = true;
+            customerRepository
+                .Update(customer);
+            unitOfWork
+                .Save();
+
 
         }
 
-        public void Update(int id,UpdateCustomerDto dto)
+        public void Update(int id, UpdateCustomerDto dto)
         {
             var customer = customerRepository
                 .FindById(id)
                  ?? throw new CustomerNotFound();
-            if (customer.IsActive == true)
-            {
-                customer.Name = dto.Name;
-                customer.LastName = dto.LastName;
-                customer.NationalCode = dto.NationalCode;
-                customer.PhoneNumber = dto.PhoneNumber;
-                customer.Email = dto.Email;
-                customerRepository
-                    .Update(customer);
-                unitOfWork
-                    .Save();
-            }
-            else throw new CustomerIsNotRegistered();
+
+            customer.Name = dto.Name;
+            customer.LastName = dto.LastName;
+            customer.NationalCode = dto.NationalCode;
+            customer.PhoneNumber = dto.PhoneNumber;
+            customer.Email = dto.Email;
+            customerRepository
+                .Update(customer);
+            unitOfWork
+                .Save();
+
 
 
         }

@@ -152,3 +152,5 @@ C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.RestApi\obj\Deb
 C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.RestApi\obj\Debug\net8.0\LoanManagementSystem.RestApi.pdb
 C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.RestApi\obj\Debug\net8.0\LoanManagementSystem.RestApi.genruntimeconfig.cache
 C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.RestApi\obj\Debug\net8.0\ref\LoanManagementSystem.RestApi.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.RestApi\bin\Debug\net8.0\LoanManagementSystem.Application.dll
+C:\Users\AVA\Desktop\New folder (4)\Project\LoanManagementSystem.RestApi\bin\Debug\net8.0\LoanManagementSystem.Application.pdb

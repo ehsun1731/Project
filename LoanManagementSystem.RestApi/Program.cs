@@ -17,6 +17,10 @@ using LoanManagementSystem.Services.LoanOffers.Contracts;
 using LoanManagementSystem.Services.LoanOffers;
 using LoanManagementSystem.Services.UnitOfWorks;
 using Microsoft.EntityFrameworkCore;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -29,22 +33,29 @@ builder.Services.AddDbContext<EfDataContext>(options =>
         builder.Configuration.GetConnectionString("DefaultConnection")));
 
 builder.Services.AddScoped<UnitOfWork, EfUnitOfWork>();
+
 builder.Services.AddScoped<CustomerService, CustomerAppService>();
 builder.Services.AddScoped<CustomerRepository, EFCustomerRepository>();
+builder.Services.AddScoped<CustomerQuery, EFCustomerQuery>();
 
 builder.Services.AddScoped<CustomerFinanciallService, CustomerFinanciallAppService>();
 builder.Services.AddScoped<CustomerFinanciallRepository, EFCustomerFinancialRepository>();
+builder.Services.AddScoped<CustomerFinanciallQuery, EFCustomerFinanciallQuery>();
 
 builder.Services.AddScoped<CustomerLoanService, CustomerLoanAppService>();
 builder.Services.AddScoped<CustomerLoanRepository, EFCustomerLoanRepository>();
-builder.Services.AddScoped<InstallmentQuery, EFInstallmentQueries>();
-
+builder.Services.AddScoped<CustomerLoanQuery, EFCustomerLoanQuery>();
 
 builder.Services.AddScoped<LoanOfferService, LoanOfferAppService>();
 builder.Services.AddScoped<LoanOfferRepository, EFLoanOfferRepository>();
+builder.Services.AddScoped<LoanOfferQuery, EFLoanOfferQuery>();
 
 builder.Services.AddScoped<InstallmentService, InstallmentAppService>();
 builder.Services.AddScoped<InstallmentRepository, EFInstallmentRepository>();
+builder.Services.AddScoped<InstallmentQuery, EFInstallmentQueries>();
+
+builder.Services.AddScoped<UpdateStatusDelayedCustomerLoanHandler, UpdateStatusDelayedCustomerLoanCommandHandler>();
+builder.Services.AddScoped<UpdateStatusRefundingCustomerloanHandler, UpdateStatusRefundingCustomerLoanCommandHandler>();
 
 var app = builder.Build();
 

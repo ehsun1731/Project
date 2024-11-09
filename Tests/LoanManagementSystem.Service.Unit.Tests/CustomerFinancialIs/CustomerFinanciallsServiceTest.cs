@@ -58,12 +58,12 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
             Save(customerfinancial);
             var dto = new AddCustomerFinanciallDtobuilder().Build();
 
-           var actual=()=> _sut.Add(customer.Id, dto);
+            var actual = () => _sut.Add(customer.Id, dto);
 
             actual.Should().ThrowExactly<CustomerAlreadyHaveAFinancialInformation>();
             var expected = ReadContext.Set<CustomerFinancial>().Count();
             expected.Should().Be(1);
-              
+
 
         }
         [Theory]
@@ -79,11 +79,30 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
             expected.Should().Be(0);
 
         }
+        [Theory]
+        [InlineData(-1)]
+        public void Add_throw_exeption_when_jobType_is_invalid(int invalidJobType)
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var dto = new AddCustomerFinanciallDtobuilder()
+                .WithJobType(invalidJobType)
+                .Build();
+
+            var actual = () => _sut.Add(customer.Id, dto);
+
+            actual.Should().ThrowExactly<InvalidJobType>();
+            var expected = ReadContext.Set<CustomerFinancial>().Count();
+            expected.Should().Be(0);
+        }
+
         [Fact]
         public void Update_Update_a_customer_finaciall_properly()
         {
             var customer = new CustomerBuilder().Build();
-                Save(customer);
+            Save(customer);
             var customerFinanciall =
                 new CustomerFinanciallBuilder()
                 .WithCustomerId(customer.Id)
@@ -94,7 +113,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
 
                 Income = 1,
                 JobType = Job.Unemployed,
-                Property=1
+                Property = 1
 
             };
 
@@ -121,14 +140,40 @@ namespace LoanManagementSystem.Service.Unit.Tests.CustomerFinancialIs
 
             };
 
-           var actual=()=> _sut.Update(invalidCustomerId, dto);
+            var actual = () => _sut.Update(invalidCustomerId, dto);
             actual.Should().ThrowExactly<CustomerFinancialDoesntExist>();
             var expected = ReadContext.Set<CustomerFinancial>().Single();
             expected.Should().BeEquivalentTo(customerFinanciall);
+
         }
+        [Theory]
+        [InlineData(-1)]
+        public void Update_throw_exeption_whenjobType_is_invalid(int invalidJobType)
+        {
+            var customer =
+                new CustomerBuilder()
+                .Build();
+            Save(customer);
+            var customerfinancial =
+               new CustomerFinanciallBuilder()
+               .WithCustomerId(customer.Id)
+               .Build();
+            Save(customerfinancial);
 
-   
+            var dto = new UpdateCustomerFinanciallDto()
+            {
 
+                Income = 1,
+                JobType = (Job)invalidJobType,
+                Property = 1
 
+            };
+            var actual = () => _sut.Update(customer.Id, dto);
+
+            actual.Should().ThrowExactly<InvalidJobType>();
+            var expected = ReadContext.Set<CustomerFinancial>().Single();
+            expected.Should().BeEquivalentTo(customerfinancial);
+
+        }
     }
 }

@@ -21,6 +21,12 @@ namespace LoanManagementSystem.TestTools.CustomerFinancialIs
                 Property = 3
             };
         }
+        public AddCustomerFinanciallDtobuilder WithJobType(int jobType)
+        {
+
+            _dto.JobType = (Job)jobType;
+            return this;
+        }
 
         public AddCustomerFinanciallDto Build()
         {

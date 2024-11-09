@@ -20,13 +20,31 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
                 .Add(customerLoan);
         }
 
-        public CustomerLoan? FindById(int customerLoanId)
+        public CustomerLoan? FindApprovedById(int customerLoanId)
         {
-           return context
+            return context
+                 .Set<CustomerLoan>()
+                 .FirstOrDefault(_ =>
+                 _.Id == customerLoanId &&
+                 _.Status == CustomerLoanStatus.Approved);
+        }
+
+        public CustomerLoan? FindPendingById(int customerloanId)
+        {
+            return context
                 .Set<CustomerLoan>()
-                .FirstOrDefault
-                (_ => _.Id == customerLoanId &&
-                _.Status==CustomerLoanStatus.Pending);
+                .FirstOrDefault(_ =>
+                _.Id == customerloanId &&
+                _.Status == CustomerLoanStatus.Pending);
+        }
+
+        public CustomerLoan? FindRefundingById(int customerLoanId)
+        {
+            return context
+                .Set<CustomerLoan>()
+                .FirstOrDefault(_ =>
+                _.Id == customerLoanId &&
+                _.Status == CustomerLoanStatus.Refunding);
         }
 
         public void Update(CustomerLoan customerloan)

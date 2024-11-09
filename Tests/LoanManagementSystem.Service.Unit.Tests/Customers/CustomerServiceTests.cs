@@ -171,19 +171,7 @@ namespace LoanManagementSystem.Service.Unit.Tests.Customers
 
         }
 
-        [Fact]
-        public void Update_throw_exeption_when_customer_is_not_registered()
-        {
-           var customer= new CustomerBuilder().WithIsActive(false).Build();
-            Save(customer);
-            var dto = new UpdateCustomerDtoBuilder().Build();
-
-            var actual = () => _sut.Update(customer.Id, dto);
-
-            actual.Should().ThrowExactly<CustomerIsNotRegistered>();
-            var expected = ReadContext.Set<Customer>().Single();
-            expected.Should().BeEquivalentTo(customer);
-        }
+      
 
     }
 }

@@ -10,8 +10,10 @@ namespace LoanManagementSystem.Services.CustomerLoans.Contracts
     public interface CustomerLoanRepository
     {
         void Add(CustomerLoan customerLoan);
-        CustomerLoan FindById(int customerLoanId);
-       
+        CustomerLoan FindApprovedById(int customerLoanId);
+      
+        CustomerLoan FindPendingById(int customerloanId);
+        CustomerLoan FindRefundingById(int customerLoanId);
         void Update(CustomerLoan customerloan);
     }
 }

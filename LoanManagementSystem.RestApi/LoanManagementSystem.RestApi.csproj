@@ -14,11 +14,8 @@
     </ItemGroup>
 
     <ItemGroup>
+      <ProjectReference Include="..\LoanManagementSystem.Application\LoanManagementSystem.Application.csproj" />
       <ProjectReference Include="..\LoanManagementSystem.Persistence.Ef\LoanManagementSystem.Persistence.Ef.csproj" />
-    </ItemGroup>
-
-    <ItemGroup>
-      <Folder Include="Installments\" />
     </ItemGroup>
 
 </Project>
