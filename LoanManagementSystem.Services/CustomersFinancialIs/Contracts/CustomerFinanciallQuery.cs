@@ -9,6 +9,6 @@ namespace LoanManagementSystem.Services.CustomersFinancialIs.Contracts
     public interface CustomerFinanciallQuery
     {
      
-        bool IsCustomerFinanciallExist(int customerId);
+        
     }
 }

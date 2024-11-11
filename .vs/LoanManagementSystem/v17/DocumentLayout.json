@@ -3,24 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.services\\customerloans\\customerloanappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customerloans\\customerloanappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}|LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.persistence.ef\\customerloans\\efcustomerloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F97D2062-76B4-4FAB-95A7-7BAD63EC6B18}|LoanManagementSystem.Persistence.Ef\\LoanManagementSystem.Persistence.Ef.csproj|solutionrelative:loanmanagementsystem.persistence.ef\\customerloans\\efcustomerloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20}|LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.application\\installments\\payinstalmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0EE6D66B-BB8A-4ABF-A0B0-C2642A145B20}|LoanManagementSystem.Application\\LoanManagementSystem.Application.csproj|solutionrelative:loanmanagementsystem.application\\installments\\payinstalmentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DD69292-F476-485A-AE9F-3C9DCD885632}|LoanManagementSystem.RestApi\\LoanManagementSystem.RestApi.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.restapi\\installments\\installmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DD69292-F476-485A-AE9F-3C9DCD885632}|LoanManagementSystem.RestApi\\LoanManagementSystem.RestApi.csproj|solutionrelative:loanmanagementsystem.restapi\\installments\\installmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\loanmanagementsystem.services\\customerloans\\contracts\\customerloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9B577C4-BB61-4E40-B988-223B3FB905A6}|LoanManagementSystem.Services\\LoanManagementSystem.Services.csproj|solutionrelative:loanmanagementsystem.services\\customerloans\\contracts\\customerloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}|Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj|c:\\users\\ava\\desktop\\new folder (4)\\project\\tests\\loanmanagementsystem.application.integration.tests\\installments\\payinstallmentcommandhandlertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2379CCFE-49FC-44AE-BBAA-288BFF8227F4}|Tests\\LoanManagementSystem.Application.Integration.Tests\\LoanManagementSystem.Application.Integration.Tests.csproj|solutionrelative:tests\\loanmanagementsystem.application.integration.tests\\installments\\payinstallmentcommandhandlertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +14,23 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "InstallmentsController.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.RestApi\\Installments\\InstallmentsController.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.RestApi\\Installments\\InstallmentsController.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.RestApi\\Installments\\InstallmentsController.cs",
-              "RelativeToolTip": "LoanManagementSystem.RestApi\\Installments\\InstallmentsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-11T11:13:38.341Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PayInstalmentCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\Installments\\PayInstalmentCommandHandler.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Application\\Installments\\PayInstalmentCommandHandler.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Application\\Installments\\PayInstalmentCommandHandler.cs",
-              "RelativeToolTip": "LoanManagementSystem.Application\\Installments\\PayInstalmentCommandHandler.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-11T11:02:08.597Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CustomerLoanRepository.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanRepository.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanRepository.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanRepository.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\CustomerLoans\\Contracts\\CustomerLoanRepository.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBAAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-11T10:35:55.825Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CustomerLoanAppService.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\CustomerLoans\\CustomerLoanAppService.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Services\\CustomerLoans\\CustomerLoanAppService.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Services\\CustomerLoans\\CustomerLoanAppService.cs",
-              "RelativeToolTip": "LoanManagementSystem.Services\\CustomerLoans\\CustomerLoanAppService.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAADwv1EAAAAMAAAAAAAAAA==",
+              "Title": "PayInstallmentCommandHandlerTest.cs",
+              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\Installments\\PayInstallmentCommandHandlerTest.cs",
+              "RelativeDocumentMoniker": "Tests\\LoanManagementSystem.Application.Integration.Tests\\Installments\\PayInstallmentCommandHandlerTest.cs",
+              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\Tests\\LoanManagementSystem.Application.Integration.Tests\\Installments\\PayInstallmentCommandHandlerTest.cs",
+              "RelativeToolTip": "Tests\\LoanManagementSystem.Application.Integration.Tests\\Installments\\PayInstallmentCommandHandlerTest.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwCAAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-11T10:27:22.678Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EFCustomerLoanRepository.cs",
-              "DocumentMoniker": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanRepository.cs",
-              "RelativeDocumentMoniker": "LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanRepository.cs",
-              "ToolTip": "C:\\Users\\AVA\\Desktop\\New folder (4)\\Project\\LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanRepository.cs",
-              "RelativeToolTip": "LoanManagementSystem.Persistence.Ef\\CustomerLoans\\EFCustomerLoanRepository.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAswCwAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-11T10:18:13.981Z",
+              "WhenOpened": "2024-11-11T17:18:08.326Z",
               "EditorCaption": ""
             }
           ]

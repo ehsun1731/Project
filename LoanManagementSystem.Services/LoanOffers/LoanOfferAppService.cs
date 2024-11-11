@@ -17,8 +17,6 @@ namespace LoanManagementSystem.Services.LoanOffers
         LoanOfferRepository loanOfferRepository) : LoanOfferService
     {
 
-
-
         public int Add(AddLoanOfferDto dto)
         {
             if (dto.DurationAsMounth == 0 || dto.TotalAmount == 0|| !Enum.IsDefined(typeof(LoanType), dto.Type))

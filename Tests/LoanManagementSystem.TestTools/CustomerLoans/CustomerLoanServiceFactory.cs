@@ -21,15 +21,15 @@ namespace LoanManagementSystem.TestTools.CustomerLoans
         public static CustomerLoanService CreatService(EfDataContext context)
         {
             var customerLoanRepository = new EFCustomerLoanRepository(context);
-            var customerLoanQuery = new EFCustomerLoanQuery(context);
-            var customerQuery = new EFCustomerQuery(context);
-            var loanOfferQuery = new EFLoanOfferQuery(context); var unitOfWork = new EfUnitOfWork(context);
+            var customerRepository = new EFCustomerRepository(context);
+                var loanOfferRepository = new EFLoanOfferRepository(context);
+            var unitOfWork = new EfUnitOfWork(context);
             return new CustomerLoanAppService(
                 unitOfWork,
                 customerLoanRepository,
-                customerLoanQuery,
-                customerQuery,
-                loanOfferQuery);     
+                customerRepository,
+                loanOfferRepository
+              );     
         }
 
     }

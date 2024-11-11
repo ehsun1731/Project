@@ -12,7 +12,7 @@ namespace LoanManagementSystem.Services.LoanOffers.Contracts
     public  interface LoanOfferQuery
     {
       
-        public bool IsExist(int loanOfferId);
+       
        
 
 

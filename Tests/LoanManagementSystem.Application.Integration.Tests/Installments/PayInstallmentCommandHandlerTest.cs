@@ -1,11 +1,10 @@
-﻿using LoanManagementSystem.Application.Installments;
+﻿using LoanManagementSystem.Application.Installments.Contracts.Commands;
 using LoanManagementSystem.Application.Installments.Contracts;
-using LoanManagementSystem.Application.Installments.Contracts.Commands;
+using LoanManagementSystem.Application.Installments;
 using LoanManagementSystem.Persistence.Ef.UnitOfWorks;
-using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
+using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.Installments.Contracts;
-using LoanManagementSystem.Services.Installments.Contracts.DTOs;
 using LoanManagementSystem.TestTools.CustomerFinancialIs;
 using LoanManagementSystem.TestTools.CustomerLoans;
 using LoanManagementSystem.TestTools.Customers;
@@ -18,18 +17,18 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using Xunit;
 using static LoanManagementSystem.Entities.CustomerLoans.Contracts.CustomerLoanStatuses;
-using static Microsoft.EntityFrameworkCore.DbLoggerCategory.Database;
+using Xunit;
+using LoanManagementSystem.Services.Installments.Contracts.DTOs;
 
-namespace LoanManagementSystem.Application.Integration.Tests
+namespace LoanManagementSystem.Application.Integration.Tests.Installments
 {
-    public class PayInstalmentCommandHandlerTest : BusinessIntegrationTest
+    public class PayInstallmentCommandHandlerTest:BusinessIntegrationTest
     {
         private readonly PayInstalmentHandler _sut;
         private readonly Mock<InstallmentService> _installmentService;
         private readonly Mock<CustomerLoanService> _customerLoanService;
-        public PayInstalmentCommandHandlerTest()
+        public PayInstallmentCommandHandlerTest()
         {
             _installmentService = new Mock<InstallmentService>();
             _customerLoanService = new Mock<CustomerLoanService>();
@@ -99,6 +98,5 @@ namespace LoanManagementSystem.Application.Integration.Tests
                 .Verify(_ =>
                 _.RefundingOrDelay(DTO));
         }
-
     }
 }

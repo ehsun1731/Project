@@ -20,12 +20,12 @@ namespace LoanManagementSystem.Services.Installments
     public class InstallmentAppService(
         UnitOfWork unitOfWork,
         InstallmentRepository installmentRepository,
-         CustomerLoanQuery customerLoanQuery)
+        CustomerLoanRepository customerLoanRepository )
         : InstallmentService
     {
         public void AddInstallments(int customerLoanId)
         {
-            var dto = customerLoanQuery.AddInstallmentsQuery(customerLoanId);
+            var dto = customerLoanRepository.AddInstallmentsQuery(customerLoanId);
             if (dto.Status == CustomerLoanStatus.Approved)
             {
                 List<Installment> instalments = [];

@@ -22,18 +22,16 @@ namespace LoanManagementSystem.Services.CustomerLoans
     public class CustomerLoanAppService(
         UnitOfWork unitOfWork,
         CustomerLoanRepository customerLoanRepository,
-        CustomerLoanQuery customerLoanQuery,
-        CustomerQuery customerQuery,
-        LoanOfferQuery loanOfferQuery
-
-          )
+        CustomerRepository customerRepository,
+       LoanOfferRepository loanOfferRepository
+        )
         : CustomerLoanService
     {
         public int Add(int customerId, int loanOfferId)
         {
-            if (!customerQuery.IsExistAndActive(customerId))
+            if (!customerRepository.IsExistAndActive(customerId))
                 throw new CustomerNotFound();
-            if (!loanOfferQuery.IsExist(loanOfferId))
+            if (!loanOfferRepository.IsExist(loanOfferId))
                 throw new LoanOfferNotFound();
 
             var customerLoan = new CustomerLoan()
@@ -55,8 +53,7 @@ namespace LoanManagementSystem.Services.CustomerLoans
             var customerLoan = customerLoanRepository
                             .FindPendingById(customerloanId)
                              ?? throw new CustomerLoanNotFound();
-            double rate = customerLoanQuery
-                            .Rate(customerloanId);
+            double rate =Rate(customerloanId);
 
             if (rate < 60)
             {
@@ -97,9 +94,7 @@ namespace LoanManagementSystem.Services.CustomerLoans
         }
         public void Close(int customerLoanId)
         {
-            var doesClose =
-                customerLoanQuery
-                .DoesClose(customerLoanId);
+            var doesClose = DoesClose(customerLoanId);
             if (doesClose == false)
                 throw new AccountNotSettled();
 
@@ -112,6 +107,45 @@ namespace LoanManagementSystem.Services.CustomerLoans
             unitOfWork.Save();
 
         }
+        public bool DoesClose(int customerLoanId)
+        {
+            if (customerLoanRepository
+                .GetTotaLaPaiment(customerLoanId) ==
+                customerLoanRepository
+                .GetTotalPaid(customerLoanId))
+                return true;
+            else
+                return false;
+        }
 
+        public double Rate(int customerLoanId)
+        {
+            var dto = customerLoanRepository.Rate(customerLoanId);
+
+            double propertyRate = 0;
+            double incomeRate = 0;
+            double jobRate = 0;
+            double totalRate = 0;
+
+            if (dto.Job == Job.employee)
+                jobRate = 20;
+            else if (dto.Job == Job.Selfemployed)
+                jobRate = 10;
+            if (dto.Income >= 10000000)
+                incomeRate = 20;
+            else if (5000000 < dto.Income && dto.Income < 10000000)
+                incomeRate = 10;
+            if (dto.TotalAmount < dto.Property * 0.2)
+                propertyRate = 20;
+            if (dto.Property * 0.5 < dto.TotalAmount && dto.TotalAmount < dto.Property * 0.7)
+                propertyRate = 10;
+            totalRate = propertyRate + incomeRate + jobRate;
+            if (dto.IsThereAnyDelayed == false)
+                totalRate += 30;
+            totalRate -= dto.DelayedInstalmentsPenalty;
+
+            return totalRate;
+
+        }
     }
 }

@@ -18,8 +18,15 @@ namespace LoanManagementSystem.Persistence.Ef.LoanOffers
                 .Add(loanOffer);
         }
 
-     
 
-       
+        public bool IsExist(int loanOfferId)
+        {
+            return context
+                .Set<LoanOffer>()
+                .Any(_ => _.Id == loanOfferId);
+        }
+
+
+
     }
 }

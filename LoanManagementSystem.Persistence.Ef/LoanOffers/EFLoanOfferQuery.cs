@@ -13,13 +13,6 @@ namespace LoanManagementSystem.Persistence.Ef.LoanOffers
     {
        
      
-        public bool IsExist(int loanOfferId)
-        {
-            return context
-                .Set<LoanOffer>()
-                .Any(_ => _.Id == loanOfferId);
-    }
-
 
 
 

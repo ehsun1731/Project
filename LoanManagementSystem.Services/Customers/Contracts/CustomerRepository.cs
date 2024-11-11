@@ -9,6 +9,8 @@ namespace LoanManagementSystem.Services.Customers.Contracts
 {
     public interface CustomerRepository
     {
+        bool IsExist(int customerId);
+        bool IsExistAndActive(int customerId);
         void Add(Customer customer);
         Customer FindById(int customerId);
      

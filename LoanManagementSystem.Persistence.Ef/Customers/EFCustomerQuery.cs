@@ -10,21 +10,6 @@ namespace LoanManagementSystem.Persistence.Ef.Customers
 {
     public class EFCustomerQuery(EfDataContext context):CustomerQuery
     {
-        public bool IsExist(int customerId)
-        {
-            return context
-                .Set<Customer>()
-                .Any(_ =>
-                _.Id == customerId);
-        }
-
-        public bool IsExistAndActive(int customerId)
-        {
-            return context
-                .Set<Customer>()
-                .Any(_ =>
-                _.Id == customerId&&
-                _.IsActive==true);
-        }
+      
     }
 }

@@ -19,16 +19,15 @@ namespace LoanManagementSystem.Services.CustomersFinancialIs
     public class CustomerFinanciallAppService(
         UnitOfWork unitOfWork,
         CustomerFinanciallRepository customerFinanciallRepository,
-        CustomerQuery customerQuery,
-        CustomerFinanciallQuery customerFinanciallQuery)
-      : CustomerFinanciallService
+        CustomerRepository customerRepository
+         ):CustomerFinanciallService
     {
         public int Add(int customerId, AddCustomerFinanciallDto dto)
         {
-            if (!customerQuery
+            if (!customerRepository
                 .IsExist(customerId))
                 throw new CustomerDoesntExist();
-            if (customerFinanciallQuery
+            if (customerFinanciallRepository
                 .IsCustomerFinanciallExist(customerId))
                 throw new CustomerAlreadyHaveAFinancialInformation();
             if (!Enum.IsDefined(typeof(Job), dto.JobType))

@@ -39,7 +39,10 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
            
         }
 
-       
+        public bool IsCustomerFinanciallExist(int customerId)
+        {
+            return context.Set<CustomerFinancial>().Any(_ => _.CustomerId == customerId);
+        }
 
         public void Update(CustomerFinancial customerFinanciall)
         {

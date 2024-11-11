@@ -15,12 +15,7 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
 {
     public class EFCustomerFinanciallQuery(EfDataContext context):CustomerFinanciallQuery
     {
-        public bool IsCustomerFinanciallExist(int customerId)
-        {
-            return context
-                .Set<CustomerFinancial>()
-                .Any(_ => _.CustomerId == customerId);
-        }
+       
        
     }
 }

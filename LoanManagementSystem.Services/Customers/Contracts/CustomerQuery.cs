@@ -8,7 +8,6 @@ namespace LoanManagementSystem.Services.Customers.Contracts
 {
     public interface CustomerQuery
     {
-        bool IsExist(int customerId);
-        bool IsExistAndActive(int customerId);
+    
     }
 }
