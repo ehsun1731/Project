@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoanManagementSystem.RestApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f91171930d8afd884b1ab7fa8ae3844eee7f213")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b747b1251d8781566fd1c7b5b114672d8c70e687")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoanManagementSystem.RestApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoanManagementSystem.RestApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

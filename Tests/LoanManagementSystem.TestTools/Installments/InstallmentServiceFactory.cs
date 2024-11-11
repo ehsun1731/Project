@@ -20,14 +20,12 @@ namespace LoanManagementSystem.TestTools.Installments
         {
             var unitOfWork = new EfUnitOfWork(context);
             var installmentRepository = new EFInstallmentRepository(context);
-            var loanOfferQuery = new EFLoanOfferQuery(context);
             var customerLoanQuery = new EFCustomerLoanQuery(context);
                 
             return new InstallmentAppService(
                 unitOfWork,
                 installmentRepository,
-                loanOfferQuery,
-                customerLoanQuery);
+               customerLoanQuery);
         }
     }
 }

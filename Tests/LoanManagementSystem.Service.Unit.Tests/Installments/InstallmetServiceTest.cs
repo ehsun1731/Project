@@ -15,6 +15,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Xunit;
+using static LoanManagementSystem.Entities.CustomerLoans.Contracts.CustomerLoanStatuses;
 
 namespace LoanManagementSystem.Service.Unit.Tests.Installments
 {
@@ -43,10 +44,11 @@ namespace LoanManagementSystem.Service.Unit.Tests.Installments
                 .WithCustomerId(customer.Id)
                 .WithloanOfferId(loanOffer.Id)
                 .WithStartDate(new DateTime(2022, 01, 01))
+                .WithStatus(CustomerLoanStatus.Approved)
                 .Build();
             Save(customerLoan);
 
-            _sut.AddRange(customerLoan.Id);
+            _sut.AddInstallments(customerLoan.Id);
 
             var expectedList = ReadContext.Set<Installment>().ToList();
             expectedList.Count().Should().Be(2);

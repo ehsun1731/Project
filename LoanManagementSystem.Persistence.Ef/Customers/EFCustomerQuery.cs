@@ -14,7 +14,17 @@ namespace LoanManagementSystem.Persistence.Ef.Customers
         {
             return context
                 .Set<Customer>()
-                .Any(_ => _.Id == customerId);
+                .Any(_ =>
+                _.Id == customerId);
+        }
+
+        public bool IsExistAndActive(int customerId)
+        {
+            return context
+                .Set<Customer>()
+                .Any(_ =>
+                _.Id == customerId&&
+                _.IsActive==true);
         }
     }
 }

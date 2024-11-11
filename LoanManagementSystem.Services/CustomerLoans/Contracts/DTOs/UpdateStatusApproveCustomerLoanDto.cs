@@ -1,6 +1,6 @@
 ﻿namespace LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs
 {
-    public class UpdateStatusRefundCustomerLoanDto
+    public class UpdateStatusApproveCustomerLoanDto
     {
         public DateTime StartDate { get; set; }
     }

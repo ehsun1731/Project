@@ -24,17 +24,18 @@ namespace LoanManagementSystem.Service.Unit.Tests.LoanOffers
         }
 
         [Fact]
-        public void Get_get_DurationAsMount_properly()
+        public void Get_make_sure_loan_offer_does_exist()
         {
-            var loanOffer =
-                new LoanOfferBuilder()
-                .WithDurationAsMounth(5)
+            var loanOffer = new LoanOfferBuilder()
                 .Build();
             Save(loanOffer);
 
-            var actual = _sut.GetDurationAsMounth(loanOffer.Id);
-            var expected = ReadContext.Set<LoanOffer>().Single();
-            expected.DurationAsMounth.Should().Be(loanOffer.DurationAsMounth);
+            var actual=_sut.IsExist(loanOffer.Id);
+
+            var expected = ReadContext.Set<LoanOffer>();
+            expected.Should().HaveCount(1);
+            actual.Should().Be(true);
         }
+     
     }
 }

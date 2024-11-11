@@ -26,7 +26,7 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerFinancials
                 .SingleOrDefault(_ => _.CustomerId == customerId);
         }
 
-        public GetFinanciallCustomerDto GetByCustomerId(int customerId)
+        public GetFinanciallCustomerDto? GetByCustomerId(int customerId)
         {
           return context.Set<CustomerFinancial>()
                 .Where(_ => _.CustomerId == customerId)

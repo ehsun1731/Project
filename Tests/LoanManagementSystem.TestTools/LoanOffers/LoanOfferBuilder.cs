@@ -26,6 +26,11 @@ namespace LoanManagementSystem.TestTools.LoanOffers
 
             };
         }
+        public LoanOfferBuilder WithMountlyPenalty(double monthlyPenalty)
+        {
+            _loanOffer.MountlyPenalty = monthlyPenalty;
+            return this;
+        }
         public LoanOfferBuilder WithTotalAmount(double totalAmount)
         {
             _loanOffer.TotalAmount = totalAmount;
@@ -36,9 +41,9 @@ namespace LoanManagementSystem.TestTools.LoanOffers
             _loanOffer.DurationAsMounth = durationAsMounth;
             return this;
         }
-        public LoanOfferBuilder WithMonthlyAmount(double monthlyAmount)
+        public LoanOfferBuilder WithMonthlyAmount(double? monthlyAmount)
         {
-            _loanOffer.MounthlyAmount = monthlyAmount;
+            _loanOffer.MounthlyAmount = monthlyAmount.Value;
             return this;
         }
 

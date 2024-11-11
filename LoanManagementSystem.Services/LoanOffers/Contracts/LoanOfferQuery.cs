@@ -11,7 +11,7 @@ namespace LoanManagementSystem.Services.LoanOffers.Contracts
 {
     public  interface LoanOfferQuery
     {
-        public double GetDurationAsMounth(int loanOfferId);
+      
         public bool IsExist(int loanOfferId);
        
 

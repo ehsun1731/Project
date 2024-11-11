@@ -10,7 +10,7 @@ namespace LoanManagementSystem.Services.Installments.Contracts
 {
     public interface InstallmentService
     {
-        void AddRange(int customerLoanId);
-        UpdateStatusDelayedCustomerLoanDto Pay(int installmentId, PayInstalmentDto dto);
+        void AddInstallments(int customerLoanId);
+        DelayedOrRefundingCustomerLoanDto Pay(int installmentId, PayInstalmentDto dto);
     }
 }

@@ -4,11 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts.DTOs
+namespace LoanManagementSystem.Application.CustomerLoans.Handlers.ApproveCustomerloan.Contracts.Commands
 {
-    public class UpdateStatusRefundingCustomerLoanCommand
+    public class ApproveCustomerLoanCommand
     {
-        
         public DateTime StartDate { get; set; }
     }
 }

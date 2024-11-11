@@ -7,6 +7,7 @@ using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.Exeptions;
 using LoanManagementSystem.Services.CustomersFinancialIs.Contracts.DTOs;
+using LoanManagementSystem.Services.Installments.Contracts.DTOs;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -23,18 +24,7 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
 {
     public class EFCustomerLoanQuery(EfDataContext context) : CustomerLoanQuery
     {
-        public GetCustomerLoanStartDateAndLoanOfferIdDto? GetCustomerLoanStartDateAndLoanOfferId(int customerLoanId)
-        {
-            return context
-                  .Set<CustomerLoan>()
-                  .Where(_ => _.Id == customerLoanId)
-                  .Select(_ => new GetCustomerLoanStartDateAndLoanOfferIdDto
-                  {
-                      StartDate = _.StartDate,
-                      LoanOfferId = _.LoanOfferId
 
-                  }).FirstOrDefault();
-        }
         public double Rate(int customerLoanId)
         {
             var dto = (from customerLoan in context.Set<CustomerLoan>()
@@ -80,22 +70,6 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
 
             return totalRate;
         }
-
-
-
-
-
-        public bool IsClose(int customerLoanId)
-        {
-            if (GetTotaLaPaiment == null || GetTotalPaid == null)
-                throw new ThereIsNoReport();
-
-            if (GetTotaLaPaiment(customerLoanId) == GetTotalPaid(customerLoanId))
-                return true;
-            else
-                return false;
-        }
-
         public List<GetCustomerLoanRefundingAndDelayedDto> GetRefundingAndDelayedReport()
         {
 
@@ -214,24 +188,51 @@ namespace LoanManagementSystem.Persistence.Ef.CustomerLoans
 
             return monthlyReport;
         }
-        private double GetTotalPaid(int customerLoanId)
-        {
-            return (from customerLoan in context.Set<CustomerLoan>()
 
-                    join loanOffer in context.Set<LoanOffer>()
-                    on customerLoan.LoanOfferId equals loanOffer.Id
-                    select loanOffer.MounthlyAmount * customerLoan.Installments.Count(_ => _.IsDelayed != null)
-                    ).FirstOrDefault();
-        }
-        private double GetTotaLaPaiment(int customerLoanId)
+        public AddInstallmentsDto? AddInstallmentsQuery(int customerLoanId)
         {
             return (from customerLoan in context.Set<CustomerLoan>()
                     where customerLoan.Id == customerLoanId
                     join loanOffer in context.Set<LoanOffer>()
                     on customerLoan.LoanOfferId equals loanOffer.Id
-                    select (loanOffer.AnnualInterestRate * loanOffer.TotalAmount)
-                    + (loanOffer.MounthlyAmount * loanOffer.DurationAsMounth)
-                    + (loanOffer.MountlyPenalty * customerLoan.Installments.Count(_ => _.IsDelayed == true))
+                    select new AddInstallmentsDto()
+                    {
+                        Status = customerLoan.Status,
+                        CustomerLoanStartDate = customerLoan.StartDate.Value,
+                        LoanOfferInstallmentsCount = loanOffer.DurationAsMounth
+
+                    }).FirstOrDefault();
+        }
+        public bool DoesClose(int customerLoanId)
+        {
+            if (GetTotaLaPaiment(customerLoanId) == GetTotalPaid(customerLoanId))
+                return true;
+            else
+                return false;
+        }
+        private double? GetTotalPaid(int customerLoanId)
+        {
+            return (from customerLoan in context.Set<CustomerLoan>()
+                    where customerLoan.Id == customerLoanId
+                    join loanOffer in context.Set<LoanOffer>()
+                    on customerLoan.LoanOfferId equals loanOffer.Id
+                    select
+                    loanOffer.MounthlyAmount * customerLoan.Installments.Count(_ =>
+                    _.IsDelayed != null) +
+                    (loanOffer.MountlyPenalty * customerLoan.Installments.Count(_ =>
+                    _.IsDelayed == true))
+                    ).FirstOrDefault();
+        }
+        private double? GetTotaLaPaiment(int customerLoanId)
+        {
+            return (from customerLoan in context.Set<CustomerLoan>()
+                    where customerLoan.Id == customerLoanId
+                    join loanOffer in context.Set<LoanOffer>()
+                    on customerLoan.LoanOfferId equals loanOffer.Id
+                    select
+                    (loanOffer.MounthlyAmount * loanOffer.DurationAsMounth)
+                    + (loanOffer.MountlyPenalty * customerLoan.Installments.Count(_ =>
+                    _.IsDelayed == true))
                     ).FirstOrDefault();
             {
             }

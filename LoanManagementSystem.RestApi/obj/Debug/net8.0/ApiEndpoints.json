@@ -148,16 +148,17 @@
         "Name": "customerloanId",
         "Type": "System.Int32",
         "IsRequired": false
+      },
+      {
+        "Name": "command",
+        "Type": "LoanManagementSystem.Application.CustomerLoans.Handlers.ApproveCustomerloan.Contracts.Commands.ApproveCustomerLoanCommand",
+        "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Double",
-        "MediaTypes": [
-          "text/plain",
-          "application/json",
-          "text/json"
-        ],
+        "Type": "System.Void",
+        "MediaTypes": [],
         "StatusCode": 200
       }
     ]
@@ -200,33 +201,6 @@
           "application/json",
           "text/json"
         ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "LoanManagementSystem.RestApi.Installments.InstallmentsController",
-    "Method": "UpdateStatusDelayedInstallmentHandler",
-    "RelativePath": "Delay",
-    "HttpMethod": "PATCH",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "installmentId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "command",
-        "Type": "LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts.Commands.UpdateStatusDelayedCustomerLoanCommand",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Void",
-        "MediaTypes": [],
         "StatusCode": 200
       }
     ]
@@ -292,6 +266,33 @@
     ]
   },
   {
+    "ContainingType": "LoanManagementSystem.RestApi.Installments.InstallmentsController",
+    "Method": "UpdateStatusDelayedInstallmentHandler",
+    "RelativePath": "Pay",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "installmentId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "command",
+        "Type": "LoanManagementSystem.Application.Installments.Contracts.Commands.PayCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
     "Method": "Creat",
     "RelativePath": "Pending",
@@ -318,33 +319,6 @@
           "application/json",
           "text/json"
         ],
-        "StatusCode": 200
-      }
-    ]
-  },
-  {
-    "ContainingType": "LoanManagementSystem.RestApi.CustomerLoans.CustomerLoanController",
-    "Method": "Refunding",
-    "RelativePath": "Refunding",
-    "HttpMethod": "PATCH",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "customerLoanId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "command",
-        "Type": "LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts.DTOs.UpdateStatusRefundingCustomerLoanCommand",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": [
-      {
-        "Type": "System.Void",
-        "MediaTypes": [],
         "StatusCode": 200
       }
     ]

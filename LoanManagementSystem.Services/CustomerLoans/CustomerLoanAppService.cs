@@ -25,21 +25,21 @@ namespace LoanManagementSystem.Services.CustomerLoans
         CustomerLoanQuery customerLoanQuery,
         CustomerQuery customerQuery,
         LoanOfferQuery loanOfferQuery
-       
+
           )
         : CustomerLoanService
     {
         public int Add(int customerId, int loanOfferId)
         {
-            if (!customerQuery.IsExist(customerId))
+            if (!customerQuery.IsExistAndActive(customerId))
                 throw new CustomerNotFound();
             if (!loanOfferQuery.IsExist(loanOfferId))
                 throw new LoanOfferNotFound();
 
             var customerLoan = new CustomerLoan()
             {
-                CustomerId=customerId,
-                LoanOfferId=loanOfferId
+                CustomerId = customerId,
+                LoanOfferId = loanOfferId
             };
             customerLoanRepository
                 .Add(customerLoan);
@@ -49,75 +49,67 @@ namespace LoanManagementSystem.Services.CustomerLoans
 
         }
 
-        public double Approvment( int customerloanId)
+        public void Approvment(int customerloanId, UpdateStatusApproveCustomerLoanDto dto)
 
         {
-
             var customerLoan = customerLoanRepository
-                .FindPendingById(customerloanId)
-                 ?? throw new CustomerLoanNotFound();
-          
-            double rate = 
-               customerLoanQuery
-                .Rate(customerloanId);
-          
+                            .FindPendingById(customerloanId)
+                             ?? throw new CustomerLoanNotFound();
+            double rate = customerLoanQuery
+                            .Rate(customerloanId);
 
-            if (rate<60)
+            if (rate < 60)
+            {
                 customerLoan.Status = CustomerLoanStatus.Rejected;
-            if (60<rate)
+            }
+            if (60 <= rate)
+            {
                 customerLoan.Status = CustomerLoanStatus.Approved;
-
-            customerLoanRepository.Update(customerLoan);
-            unitOfWork.Save();
-            return rate;
-        }
-
-        public void Refunding(int customerLoanId, UpdateStatusRefundCustomerLoanDto dto)
-        {
-            var customerLoan = customerLoanRepository
-                .FindApprovedById(customerLoanId)
-                 ?? throw new CustomerLoanNotFound();
-            customerLoan.StartDate = dto.StartDate;
-            customerLoan.Status = CustomerLoanStatus.Refunding;
+                customerLoan.StartDate = dto.StartDate;
+            }
             customerLoanRepository.Update(customerLoan);
             unitOfWork.Save();
 
-
         }
 
-        public void Delayed(UpdateStatusDelayedCustomerLoanDto dto)
+        public void RefundingOrDelay(DelayedOrRefundingCustomerLoanDto dto)
         {
 
             var customerLoan = customerLoanRepository
-                .FindRefundingById(dto.CustomerLoanId)
+                .FindRefundingOrApprovedOrDelayedById(dto.CustomerLoanId)
                  ?? throw new CustomerLoanNotFound();
-
-            if (!dto.IsDelayed)
-                throw new PaymentIsInTime();
-            
-                customerLoan.Status = CustomerLoanStatus.Delayed;
+            if (customerLoan.Status != CustomerLoanStatus.Delayed)
+            {
+                if (!dto.IsDelayed)
+                {
+                    customerLoan.Status = CustomerLoanStatus.Refunding;
+                }
+                else
+                {
+                    customerLoan.Status = CustomerLoanStatus.Delayed;
+                }
                 customerLoanRepository
                     .Update(customerLoan);
                 unitOfWork.Save();
-           
-                
+            }
+
 
         }
         public void Close(int customerLoanId)
         {
-            var isClose = 
+            var doesClose =
                 customerLoanQuery
-                .IsClose(customerLoanId);
-            if (isClose == false)
+                .DoesClose(customerLoanId);
+            if (doesClose == false)
                 throw new AccountNotSettled();
-           
+
             var customerLoan = customerLoanRepository
-                    .FindRefundingById(customerLoanId)
+                    .FindRefundingOrDelayedById(customerLoanId)
                     ?? throw new CustomerLoanNotFound();
-                customerLoan.Status = CustomerLoanStatus.Closed;
-                customerLoanRepository
-                    .Update(customerLoan);
-                unitOfWork.Save();
+            customerLoan.Status = CustomerLoanStatus.Closed;
+            customerLoanRepository
+                .Update(customerLoan);
+            unitOfWork.Save();
 
         }
 

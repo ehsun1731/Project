@@ -17,10 +17,11 @@ using LoanManagementSystem.Services.LoanOffers.Contracts;
 using LoanManagementSystem.Services.LoanOffers;
 using LoanManagementSystem.Services.UnitOfWorks;
 using Microsoft.EntityFrameworkCore;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusApproveCustomerloan;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusApproveCustomerloan.Contracts;
+using LoanManagementSystem.Application.Installments;
+using LoanManagementSystem.Application.Installments.Contracts;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -54,8 +55,8 @@ builder.Services.AddScoped<InstallmentService, InstallmentAppService>();
 builder.Services.AddScoped<InstallmentRepository, EFInstallmentRepository>();
 builder.Services.AddScoped<InstallmentQuery, EFInstallmentQueries>();
 
-builder.Services.AddScoped<UpdateStatusDelayedCustomerLoanHandler, UpdateStatusDelayedCustomerLoanCommandHandler>();
-builder.Services.AddScoped<UpdateStatusRefundingCustomerloanHandler, UpdateStatusRefundingCustomerLoanCommandHandler>();
+builder.Services.AddScoped<ApproveCustomerloanHandler, ApproveCustomerloanCommandhandler>();
+builder.Services.AddScoped<PayInstalmentHandler, PayInstalmentCommandHandler>();
 
 var app = builder.Build();
 

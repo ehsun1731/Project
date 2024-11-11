@@ -1,11 +1,11 @@
-﻿using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts.Commands;
+﻿
+using LoanManagementSystem.Application.CustomerLoans.Handlers.ApproveCustomerloan.Contracts.Commands;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusApproveCustomerloan;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusApproveCustomerloan.Contracts;
 using LoanManagementSystem.Persistence.Ef.UnitOfWorks;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
 using LoanManagementSystem.Services.Installments.Contracts;
-using LoanManagementSystem.Services.Installments.Contracts.DTOs;
 using LoanManagementSystem.TestTools.CustomerFinancialIs;
 using LoanManagementSystem.TestTools.CustomerLoans;
 using LoanManagementSystem.TestTools.Customers;
@@ -22,26 +22,27 @@ using Xunit;
 
 namespace LoanManagementSystem.Application.Integration.Tests.CustomerLoans
 {
-    public class UpdateStatusDelayedCustomerLoanCommandHandlerTest: BusinessIntegrationTest
+    public class ApproveCustomerLoanCommandHandlerTest : BusinessIntegrationTest
     {
-        private readonly UpdateStatusDelayedCustomerLoanHandler _sut;
+        private readonly ApproveCustomerloanHandler _sut ;
         private readonly Mock<InstallmentService> _installmentService;
         private readonly Mock<CustomerLoanService> _customerLoanService;
-        public UpdateStatusDelayedCustomerLoanCommandHandlerTest()
+        public ApproveCustomerLoanCommandHandlerTest()
         {
             _installmentService = new Mock<InstallmentService>();
             _customerLoanService = new Mock<CustomerLoanService>();
             var unitOfWork = new EfUnitOfWork(SetupContext);
-            _sut = new UpdateStatusDelayedCustomerLoanCommandHandler(
+            _sut = new ApproveCustomerloanCommandhandler(
                 unitOfWork,
-                _installmentService.Object,
-                _customerLoanService.Object);
+                _customerLoanService.Object,
+                _installmentService.Object);
 
         }
 
-       [Fact]
-        public void Update_Update_status_of_customerLoan_to_Delayed_properly()
+        [Fact]
+        public void Update_update_status_Approve_customerLoan_and_creat_installments_Properly()
         {
+           
             var customer =
                 new CustomerBuilder()
                 .Build();
@@ -66,35 +67,36 @@ namespace LoanManagementSystem.Application.Integration.Tests.CustomerLoans
                .WithDueDate(new DateTime(2020, 02, 01))
                .WithCustomerLoanId(customerLoan.Id)
                .Build();
-            Save(installment);
-            var DTO = new UpdateStatusDelayedCustomerLoanDto()
+            var command = new ApproveCustomerLoanCommand()
             {
-                CustomerLoanId =customerLoan.Id,
-                IsDelayed = true
+                StartDate = new DateTime(2020, 02, 02)
+
             };
-            var command = new UpdateStatusDelayedCustomerLoanCommand()
-            {
-                PayDate=new DateTime(2020,01,01)
-            };
-            _installmentService
-                .Setup(_ => 
-                _.Pay(installment.Id,
-                It.Is<PayInstalmentDto>(dto =>
-                dto.PayDate == command.PayDate))).Returns( DTO);
-            _customerLoanService
-                .Setup(_ => _.Delayed(DTO));
+
+            _customerLoanService.Setup(_ =>
+            _.Approvment(customerLoan.Id,
+            It.Is<UpdateStatusApproveCustomerLoanDto>(dto =>
+            dto.StartDate == command.StartDate)));
+            _installmentService.Setup(_ =>
+            _.AddInstallments(customerLoan.Id));
 
 
-            _sut.hanlder(installment.Id,command);
+            _sut.Handler(customerLoan.Id,command);
 
-            _installmentService
-                .Verify(_ =>
-                _.Pay(installment.Id,
-                It.Is<PayInstalmentDto>(dto =>
-                dto.PayDate == command.PayDate)));
-            _customerLoanService
-                .Verify(_ => _.Delayed(DTO));
+            _customerLoanService.Verify(_ =>
+            _.Approvment(customerLoan.Id,
+            It.Is<UpdateStatusApproveCustomerLoanDto>(dto =>
+            dto.StartDate == command.StartDate)));
+            _installmentService.Verify(_ =>
+            _.AddInstallments(customerLoan.Id));
+
+
+
         }
+
+
+
+
 
     }
 }

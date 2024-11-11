@@ -13,20 +13,22 @@ namespace LoanManagementSystem.Persistence.Ef.Customers
     {
         public void Add(Customer customer)
         {
-            context.Set<Customer>().Add(customer);
+            context.Set<Customer>()
+                .Add(customer);
         }
 
-        public Customer FindById(int customerId)
+        public Customer? FindById(int customerId)
         {
-           return context.Set<Customer>().FirstOrDefault(_ => _.Id == customerId);
+           return context.Set<Customer>()
+                .FirstOrDefault(_ =>
+           _.Id == customerId);
         }
 
       
 
         public void Update(Customer customer)
         {
-            context
-                .Set<Customer>()
+            context.Set<Customer>()
                 .Update(customer);
         }
     }

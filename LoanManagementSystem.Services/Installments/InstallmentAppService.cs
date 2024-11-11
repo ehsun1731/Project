@@ -13,61 +13,58 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static LoanManagementSystem.Entities.CustomerLoans.Contracts.CustomerLoanStatuses;
 
 namespace LoanManagementSystem.Services.Installments
 {
     public class InstallmentAppService(
         UnitOfWork unitOfWork,
         InstallmentRepository installmentRepository,
-        LoanOfferQuery loanOfferQuery,
-        CustomerLoanQuery customerLoanQuery) 
+         CustomerLoanQuery customerLoanQuery)
         : InstallmentService
     {
-        public void AddRange(int customerLoanId)
+        public void AddInstallments(int customerLoanId)
         {
-            var customerLoan = customerLoanQuery
-                .GetCustomerLoanStartDateAndLoanOfferId(customerLoanId)
-                ?? throw new ThereIsNoReport();
-
-            var durationAsMounth = loanOfferQuery
-                .GetDurationAsMounth(customerLoan.LoanOfferId);
-                
-            var startDate = customerLoan.StartDate;
-            
-            List<Installment> instalments = [];
-            for (int i=1; i<durationAsMounth+1; i++)
+            var dto = customerLoanQuery.AddInstallmentsQuery(customerLoanId);
+            if (dto.Status == CustomerLoanStatus.Approved)
             {
-                var instalment = new Installment()
+                List<Installment> instalments = [];
+                for (int i = 1; i < dto.LoanOfferInstallmentsCount + 1; i++)
                 {
-                    CustomerLoanId = customerLoanId,
-                    DueDate = startDate!.Value
-                    .AddMonths(i),
-                };
-                instalments
-                    .Add(instalment);
-                
+                    var instalment = new Installment()
+                    {
+                        CustomerLoanId = customerLoanId,
+                        DueDate = dto.CustomerLoanStartDate.AddMonths(i),
+                    };
+                    instalments
+                        .Add(instalment);
 
-            };
+
+                };
                 installmentRepository
                 .AddRange(instalments);
                 unitOfWork
                 .Save();
 
-            
+            }
         }
 
-        public UpdateStatusDelayedCustomerLoanDto Pay(int installmentId, PayInstalmentDto dto)
+        public DelayedOrRefundingCustomerLoanDto Pay(int installmentId, PayInstalmentDto dto)
         {
             var installment = installmentRepository.FindById(installmentId)
                  ?? throw new InstalmentNotFound();
             installment.PaidDate = dto.PayDate;
             if (installment.PaidDate <= installment.DueDate)
+            {
                 installment.IsDelayed = false;
+            }
             else
-            { installment.IsDelayed = true; }
+            { 
+                installment.IsDelayed = true;
+            }
             installmentRepository.Update(installment);
             unitOfWork.Save();
-            return new UpdateStatusDelayedCustomerLoanDto()
+            return new DelayedOrRefundingCustomerLoanDto()
             {
                 CustomerLoanId = installment.CustomerLoanId,
                 IsDelayed = installment.IsDelayed.Value

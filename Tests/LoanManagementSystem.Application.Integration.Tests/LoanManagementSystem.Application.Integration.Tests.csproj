@@ -23,4 +23,8 @@
       <ProjectReference Include="..\LoanManagementSystem.TestTools\LoanManagementSystem.TestTools.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Installments\" />
+    </ItemGroup>
+
 </Project>

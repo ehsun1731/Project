@@ -7,10 +7,9 @@ namespace LoanManagementSystem.Services.CustomerLoans.Contracts
     public interface CustomerLoanService
     {
         int Add(int customerId, int loanOfferId);
-        double Approvment(int customerId);
-        void Delayed(UpdateStatusDelayedCustomerLoanDto dto);
-        void Refunding(int id, UpdateStatusRefundCustomerLoanDto dto);
-        public void Close(int customerLoanId);
+        void Approvment(int customerloanId, UpdateStatusApproveCustomerLoanDto dto);
+        void RefundingOrDelay(DelayedOrRefundingCustomerLoanDto dto);
+        void Close(int customerLoanId);
 
 
     }

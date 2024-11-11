@@ -1,6 +1,6 @@
-﻿using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateCustomerloan.Contracts.DTOs;
-using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusDelayedCustomerloanHandler.Contracts;
+﻿
+using LoanManagementSystem.Application.CustomerLoans.Handlers.ApproveCustomerloan.Contracts.Commands;
+using LoanManagementSystem.Application.CustomerLoans.Handlers.UpdateStatusApproveCustomerloan.Contracts;
 using LoanManagementSystem.Persistence.Ef.CustomerLoans;
 using LoanManagementSystem.Services.CustomerLoans.Contracts;
 using LoanManagementSystem.Services.CustomerLoans.Contracts.DTOs;
@@ -15,7 +15,7 @@ namespace LoanManagementSystem.RestApi.CustomerLoans
     public class CustomerLoanController(
         CustomerLoanService service,
         CustomerLoanQuery query,
-        UpdateStatusRefundingCustomerloanHandler handler) : ControllerBase
+        ApproveCustomerloanHandler handler) : ControllerBase
     {
         [HttpPost("/Pending")]
         public int Creat([FromQuery] int customerId, [FromQuery] int loanOfferId)
@@ -25,9 +25,9 @@ namespace LoanManagementSystem.RestApi.CustomerLoans
 
 
         [HttpPatch("/AproveOrReject")]
-        public double Approvment(int customerloanId)
+        public void Approvment(int customerloanId,ApproveCustomerLoanCommand command)
         {
-            return service.Approvment(customerloanId);
+            handler.Handler(customerloanId,command);
 
         }
         [HttpPatch("/Close")]
@@ -35,11 +35,7 @@ namespace LoanManagementSystem.RestApi.CustomerLoans
         {
             service.Close(customerLoanId);
         }
-        [HttpPatch("/Refunding")]
-        public void Refunding(int customerLoanId, UpdateStatusRefundingCustomerLoanCommand command)
-        {
-            handler.Handler( customerLoanId,  command);
-        }
+       
         [HttpGet("/GetRefundingAndDelayedReport")]
         public List<GetCustomerLoanRefundingAndDelayedDto> GetRefundingAndDelayedReport()
         {
